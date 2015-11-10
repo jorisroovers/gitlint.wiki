@@ -18,6 +18,7 @@
     - ```--report```: html report
 - Configuration
     - Work on a different git repo than the current directory: ```--target``` parameter.
+    - Generate a .gitlint config file: ```--generate-config```
 - Documentation 
     - Create demo using [https://asciinema.org/]()
 - Developer convenience:
