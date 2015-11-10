@@ -1,3 +1,10 @@
+# 0.6.0 Release
+- color output for commit hook
+- Work on a different git repo than the current directory: ```--target``` parameter.
+- Generate a .gitlint config file: ```--generate-config```
+
+#Future
+
 - More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
@@ -16,10 +23,5 @@
     - ```--summary``` option: print out a summary at the end. Contains: number/type or errors
     - ```--count``` option: only print out the number of violations
     - ```--report```: html report
-    - color output for commit hook
-- Configuration
-    - Work on a different git repo than the current directory: ```--target``` parameter.
-    - Generate a .gitlint config file: ```--generate-config```
 - Developer convenience:
-    - More unit tests, always more unit tests
     - Integration tests
