@@ -1,0 +1,25 @@
+- More rules: 
+    - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
+      a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
+      This can be useful as a reminder if developers often submit code without updating the documentation or tests.
+    - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
+    - Rules for different attributes of the the commit message: author, date, etc
+- More rule options:
+    - title-must-not-contain-word: case sensitive match
+    - title-trailing-punctuation: define punctuation
+- Rule improvements:
+    - body-changed-file-mention: list all files/directories that need to be mentioned as part of the violation
+    - body-changed-file-mention: distinction between change file and directory in output
+- Git hooks:
+    - appending to an existing hook (after user confirmation)
+- Reporting:
+    - ```--summary``` option: print out a summary at the end. Contains: number/type or errors
+    - ```--count``` option: only print out the number of violations
+    - ```--report```: html report
+- Configuration
+    - Work on a different git repo than the current directory: ```--target``` parameter.
+- Documentation 
+    - Create demo using [https://asciinema.org/]()
+- Developer convenience:
+    - More unit tests, always more unit tests
+    - Integration tests
