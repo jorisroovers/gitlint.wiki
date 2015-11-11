@@ -1,6 +1,8 @@
 # 0.6.0 Release
 - color output for commit hook
 - Work on a different git repo than the current directory: ```--target``` parameter.
+  - Take the ```--target``` parameter into account for ```--install-hook``` and ```--uninstall-hook``` options
+  - Change the error message when the target directory is not a git repo depending on whether it's the current dir or not
 - Generate a .gitlint config file: ```--generate-config```
 
 #Future
