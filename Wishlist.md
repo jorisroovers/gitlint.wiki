@@ -6,6 +6,10 @@
 - Generate a .gitlint config file: ```--generate-config``` **[DONE]**
 - ```--config``` parameter should only accept files, currently also accepts directories **[DONE]**
 - gif of gitlint on github homepage
+  - Update ASCII CINEMA with latest version
+- Add line to docs indicating that docs only apply to latest version on pypi
+- Add python 2.7-3.4,3.5 badge on github page
+
 
 #Future
 
