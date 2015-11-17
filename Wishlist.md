@@ -33,3 +33,5 @@
     - ```--report```: html report
 - Developer convenience:
     - Integration tests
+- Misc:
+    - Allow ```target``` to be set as part of gitlint config
