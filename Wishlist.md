@@ -1,3 +1,11 @@
+# 0.7.0 Release (WIP) # 
+- Documentation:
+   - gif of gitlint on github homepage
+   - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage)
+   - gitlint generate-config on the Configuration documentation page
+
+
+
 # 0.6.0 Release
 - color output for commit hook **[DONE]**
 - Work on a different git repo than the current directory: ```--target``` parameter. **[DONE]**
@@ -5,10 +13,9 @@
   - Change the error message when the target directory is not a git repo depending on whether it's the current dir or not
 - Generate a .gitlint config file: ```--generate-config``` **[DONE]**
 - ```--config``` parameter should only accept files, currently also accepts directories **[DONE]**
-- gif of gitlint on github homepage
-  - Update ASCII CINEMA with latest version
-- Add line to docs indicating that docs only apply to latest version on pypi
-- Add python 2.7-3.4,3.5 badge on github page
+  - Update ASCII CINEMA with latest version **[DONE]**
+- Add line to docs indicating that docs only apply to latest version on pypi **[DONE]**
+- Add python 2.7-3.4,3.5 badge on github page **[DONE]**
 
 
 #Future
