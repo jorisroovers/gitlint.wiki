@@ -1,6 +1,6 @@
 # 0.7.0 Release (WIP) 
 - Developer convenience:
-    - Integration tests *[DONE]*
+    - Integration tests **[DONE]**
 - More rules:
    - Rules for different attributes of the the commit message: author, date, etc
 - Configuration
