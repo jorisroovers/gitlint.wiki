@@ -1,4 +1,12 @@
-# 0.7.0 Release (WIP) # 
+# 0.7.0 Release (WIP) 
+- Developer convenience:
+    - Integration tests *[DONE]*
+- More rules:
+   - Rules for different attributes of the the commit message: author, date, etc
+- Configuration
+   - Support ```gitlint-config``` in git commit messages to set any config
+   - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
+
 - Documentation:
    - gif of gitlint on github homepage
    - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage)
@@ -25,7 +33,7 @@
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
-    - Rules for different attributes of the the commit message: author, date, etc
+    
 - More rule options:
     - title-must-not-contain-word: case sensitive match
     - title-trailing-punctuation: define punctuation
@@ -38,7 +46,6 @@
     - ```--summary``` option: print out a summary at the end. Contains: number/type or errors
     - ```--count``` option: only print out the number of violations
     - ```--report```: html report
-- Developer convenience:
-    - Integration tests
+
 - Misc:
     - Allow ```target``` to be set as part of gitlint config
