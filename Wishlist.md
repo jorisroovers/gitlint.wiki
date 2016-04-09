@@ -49,3 +49,4 @@
 
 - Misc:
     - Allow ```target``` to be set as part of gitlint config
+    - Specify the commit id of the commit to lint
