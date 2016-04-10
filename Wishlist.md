@@ -33,6 +33,7 @@
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
+    - Custom user specified rules. E.g. gitlint picking up any rule classes specified in ```GITLINT_PATH``` env variable.
     
 - More rule options:
     - title-must-not-contain-word: case sensitive match
@@ -46,6 +47,7 @@
     - ```--summary``` option: print out a summary at the end. Contains: number/type or errors
     - ```--count``` option: only print out the number of violations
     - ```--report```: html report
+    - INFO report: After linting, gitlint optionally prints some stats (e.g.: This is Joris' 10th commit, totalling 300 lines of change).
 
 - Misc:
     - Allow ```target``` to be set as part of gitlint config
