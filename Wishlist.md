@@ -3,15 +3,11 @@
     - Integration tests **[DONE]**
 - More rules:
    - Rules for different attributes of the the commit message: author, date, etc
-- Configuration
-   - Support ```gitlint-config``` in git commit messages to set any config
-   - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
-
+- Bugfixes
 - Documentation:
    - gif of gitlint on github homepage
    - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage)
    - gitlint generate-config on the Configuration documentation page
-
 
 
 # 0.6.0 Release
@@ -55,3 +51,7 @@
 - Misc:
     - Allow ```target``` to be set as part of gitlint config
     - Specify the commit id of the commit to lint
+
+- Configuration
+   - Support ```gitlint-config``` in git commit messages to set any config
+   - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
