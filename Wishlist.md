@@ -32,6 +32,7 @@
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
+    - Checking for Signed-Off-By lines: https://git.eclipse.org/r/Documentation/user-signedoffby.html
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
     - Custom user specified rules. E.g. gitlint picking up any rule classes specified in ```GITLINT_PATH``` env variable.
         - We would need to ensure that the rule names don't collide with the existing names. Also, rule id's would probably all need to start with e.g. 'U' from 'user-defined-rule'.
