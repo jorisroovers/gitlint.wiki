@@ -32,7 +32,6 @@
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
     - Custom user specified rules. E.g. gitlint picking up any rule classes specified in ```GITLINT_PATH``` env variable.
         - We would need to ensure that the rule names don't collide with the existing names. Also, rule id's would probably all need to start with e.g. 'U' from 'user-defined-rule'.
-
     
 - More rule options:
     - title-must-not-contain-word: case sensitive match
@@ -47,11 +46,11 @@
     - ```--count``` option: only print out the number of violations
     - ```--report```: html report
     - INFO report: After linting, gitlint optionally prints some stats (e.g.: This is Joris' 10th commit, totalling 300 lines of change).
-
-- Misc:
-    - Allow ```target``` to be set as part of gitlint config
-    - Specify the commit id of the commit to lint
-
 - Configuration
    - Support ```gitlint-config``` in git commit messages to set any config
    - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
+- Developer convencience:  
+  - Enable lint style checks
+- Misc:
+    - Allow ```target``` to be set as part of gitlint config
+    - Specify the commit id of the commit to lint
