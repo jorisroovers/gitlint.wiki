@@ -9,6 +9,7 @@
   - Print commit message on abort (or allow to edit) 
 - Support for python 2.6 **[IN PROGRESS]**
 - Ignore merge commits **[DONE]**
+- Ignore cherry-pick/squash commits
 - Documentation:
    - gif of gitlint on github homepage
    - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage) **[DONE]**
