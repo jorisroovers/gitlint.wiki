@@ -32,10 +32,10 @@
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
     - Custom user specified rules. E.g. gitlint picking up any rule classes specified in ```GITLINT_PATH``` env variable.
         - We would need to ensure that the rule names don't collide with the existing names. Also, rule id's would probably all need to start with e.g. 'U' from 'user-defined-rule'.
-    
 - More rule options:
     - title-must-not-contain-word: case sensitive match
     - title-trailing-punctuation: define punctuation
+    - int options should have min and max allowed values (this can be especially useful for when we implement user defined rules)
 - Rule improvements:
     - body-changed-file-mention: list all files/directories that need to be mentioned as part of the violation
     - body-changed-file-mention: distinction between change file and directory in output
