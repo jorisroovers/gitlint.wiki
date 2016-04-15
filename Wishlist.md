@@ -55,3 +55,4 @@
     - Allow ```target``` to be set as part of gitlint config
     - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
+    - Investigate whether we should be ignoring Squash and Cherry pick commits
