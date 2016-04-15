@@ -3,11 +3,16 @@
     - Integration tests **[DONE]**
 - More rules:
    - Rules for different attributes of the the commit message: author, date, etc
-- Bugfixes
+- Bugfixes:
+  - Support for Attlassian SourceTree **[DONE]**
+  - Hook fix: remove -e option from read **[DONE]**
+  - Print commit message on abort (or allow to edit) 
+- Support for python 2.6 **[IN PROGRESS]**
+- Ignore merge commits **[DONE]**
 - Documentation:
    - gif of gitlint on github homepage
-   - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage)
-   - gitlint generate-config on the Configuration documentation page
+   - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage) **[DONE]**
+   - gitlint generate-config on the Configuration documentation page **[DONE]**
 
 
 # 0.6.0 Release
