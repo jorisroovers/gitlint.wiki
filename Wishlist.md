@@ -61,3 +61,4 @@
     - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
     - pypy support 
+    - reimplement commit-msg hook in gitlint instead of doing the logic in bash (advantages: more easily unit test, more cross platform and cross shell, easier to use more complex logic in python).
