@@ -1,9 +1,18 @@
 # Creating a Release #
 **Start by quickly reviewing this page so that you are aware of all steps.**
 # Prepare the code for release
-1. Bump the version number in ```gitlint/__init__.py```
-2. Update the CHANGELOG.md
-3. Run tests
+1. Run tests
+```bash
+./run_tests.sh -a
+# in vagrant
+./run_tests.sh --all-env
+```
+2. Check if docs build
+```bash
+mkdocs build
+```
+3. Bump the version number in ```gitlint/__init__.py```
+4. Update the CHANGELOG.md
 
 # Test the build
 ```bash
@@ -38,11 +47,22 @@ source .venv/bin/activate
 
 # Install
 gitlint # should not work
-pip install -r requirements.txt # You can't always install dependencies from testpypi. Just make sure the setup.py file contains the same dependencies as requirements.txt
+pip install -r /vagrant/requirements.txt # You can't always install dependencies from testpypi. Just make sure the setup.py file contains the same dependencies as requirements.txt
 pip install -i https://testpypi.python.org/pypi gitlint
+# Run qa tests
+cd /vagrant
+# make sure the virtualenv of the new release is active
+./run_tests.sh -i
 # Do some basic testing
+cd /tmp/release-0.1.0-test/
 gitlint --version # should print the correct version
-[more basic sanity testing]
+git init foo && cd foo
+git config user.email foo@bar.com
+git config user.name "Joris Roovers"
+git commit --allow-empty -m "WIP: foo"
+gitlint
+gitlint install-hook
+git commit --allow-empty -m "WIP: foo2"
 ```
 
 # Release on pypi
@@ -68,10 +88,25 @@ source .venv/bin/activate
 
 # Install
 gitlint # should not work
-pip install yamlpal
+pip install --no-cache-dir gitlint # no-cache-dir to disable caching (otherwise pip doesn't always find the new package)
 # Do some basic testing
+cd /vagrant
+./run_tests.sh -i
+cd /tmp/release-0.1.0/
 gitlint --version # should print the correct version
-[do more testing]
+git init foo
+cd foo
+git config user.email foo@bar.com
+git config user.name "Joris Roovers"
+git commit --allow-empty -m "WIP: foo"
+gitlint
+gitlint install-hook
+git commit --allow-empty -m "WIP: foo2"
+```
+
+# Push new docs
+```
+mkdocs gh-deploy
 ```
 
 # Commit and push release commit to github
