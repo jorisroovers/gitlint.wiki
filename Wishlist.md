@@ -1,8 +1,10 @@
+# 0.8.0 Release (Aspirational)
+- Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule)
+- Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
+- User defined rules
 # 0.7.0 Release (WIP) 
 - Developer convenience:
     - Integration tests **[DONE]**
-- More rules:
-   - Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
 - Bugfixes:
   - Support for Attlassian SourceTree **[DONE]**
   - Hook fix: remove -e option from read **[DONE]**
