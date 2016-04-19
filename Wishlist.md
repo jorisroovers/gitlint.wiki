@@ -13,7 +13,7 @@
 - Support for python 2.6 **[DONE]**
 - Ignore merge commits **[DONE]**
 - Documentation:
-   - gif of gitlint on github homepage
+   - link to asciinema demo of gitlint on gitlint github page **[DONE]**
    - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage) **[DONE]**
    - gitlint generate-config on the Configuration documentation page **[DONE]**
 
