@@ -2,12 +2,12 @@
 - Developer convenience:
     - Integration tests **[DONE]**
 - More rules:
-   - Rules for different attributes of the the commit message: author, date, etc
+   - Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
 - Bugfixes:
   - Support for Attlassian SourceTree **[DONE]**
   - Hook fix: remove -e option from read **[DONE]**
-  - Print commit message on abort (or allow to edit) 
-- Support for python 2.6 **[IN PROGRESS]**
+  - Print commit message on abort (or allow to edit) **[DONE]**
+- Support for python 2.6 **[DONE]**
 - Ignore merge commits **[DONE]**
 - Documentation:
    - gif of gitlint on github homepage
