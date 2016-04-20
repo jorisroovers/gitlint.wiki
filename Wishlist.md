@@ -3,7 +3,7 @@
 - Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
 - User defined rules
 
-# 0.7.0 Release (WIP) 
+# 0.7.0 Release
 - Developer convenience:
     - Integration tests **[DONE]**
 - Bugfixes:
