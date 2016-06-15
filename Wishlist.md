@@ -2,6 +2,7 @@
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule)
 - Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
 - User defined rules
+- Print rules and their options as part of debug mode
 
 # 0.7.0 Release
 - Developer convenience:
