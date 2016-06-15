@@ -1,13 +1,17 @@
 # Creating a Release #
 **Start by quickly reviewing this page so that you are aware of all steps.**
 # Prepare the code for release
-1. Run tests
+1. Make sure gitlint is installed in develop mode
+```bash
+python setup.py gitlint
+```
+2. Run tests
 ```bash
 ./run_tests.sh -a
 # in vagrant
 ./run_tests.sh --all-env
 ```
-2. Check if docs build
+3. Check if docs build
 ```bash
 mkdocs build
 ```
