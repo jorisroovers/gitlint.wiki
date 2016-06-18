@@ -77,6 +77,7 @@ rm -rf dist/
 # Do a rebuild and upload
 python setup.py sdist bdist_wheel upload -r pypi
 ```
+Check package at https://pypi.python.org/pypi/gitlint/
 
 # Test installation of released package
 ```bash
@@ -123,6 +124,8 @@ Template commit message:
 
 Full Release details in CHANGELOG.md.
 ```
+
+**WAIT FOR TRAVIS CI TO FINISH TESTING**
 
 # Tag git commit
 ```bash
