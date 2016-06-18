@@ -3,7 +3,7 @@
 # Prepare the code for release
 1. Make sure gitlint is installed in develop mode
 ```bash
-python setup.py gitlint
+python setup.py develop
 ```
 2. Run tests
 ```bash
@@ -35,6 +35,7 @@ rm -rf dist/
 # Do a rebuild and upload
 python setup.py sdist bdist_wheel upload -r pypitest
 ```
+Check if package is properly uploaded and documentation looks good at: https://testpypi.python.org/pypi/gitlint/
 
 # Test installation of test package
 ```bash
