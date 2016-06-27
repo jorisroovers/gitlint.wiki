@@ -3,6 +3,7 @@
 - Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
 - User defined rules
 - Print rules and their options as part of debug mode
+- Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
 
 # 0.7.0 Release
 - Developer convenience:
@@ -62,7 +63,6 @@
   - Enable lint style checks
 - Misc:
     - Allow ```target``` to be set as part of gitlint config
-    - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
     - pypy support 
     - reimplement commit-msg hook in gitlint instead of doing the logic in bash (advantages: more easily unit test, more cross platform and cross shell, easier to use more complex logic in python).
