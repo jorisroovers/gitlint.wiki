@@ -56,6 +56,7 @@
     - ```--count``` option: only print out the number of violations
     - ```--report```: html report
     - INFO report: After linting, gitlint optionally prints some stats (e.g.: This is Joris' 10th commit, totalling 300 lines of change).
+     -> this can be implemented using a ```ReportingRule```.
 - Configuration
    - Support ```gitlint-config``` in git commit messages to set any config
    - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
