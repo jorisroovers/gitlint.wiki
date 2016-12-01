@@ -3,6 +3,7 @@
 - Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
 - User defined rules
 - Print rules and their options as part of debug mode
+- Dependency package bump to latest versions
 - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
 
 # 0.7.0 Release
