@@ -2,7 +2,7 @@
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
 - Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
 - User defined rules **[IN PROGRESS]**
-- Pylint coverage on all python versions + part of testing in travis
+- Pylint coverage on all python versions + part of testing in travis [DONE]
 - Print rules and their options as part of debug mode
 - Dependency package bump to latest versions **[IN PROGRESS]**
 - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
@@ -64,8 +64,6 @@
 - Configuration
    - Support ```gitlint-config``` in git commit messages to set any config
    - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
-- Developer convenience:  
-  - Enable lint style checks
 - Misc:
     - Allow ```target``` to be set as part of gitlint config
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
