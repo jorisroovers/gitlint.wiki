@@ -49,6 +49,7 @@
     - title-trailing-punctuation: define punctuation
     - int options should have min and max allowed values (this can be especially useful for when we implement user defined rules)
 - Ignore revert commits
+- Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 - Rule improvements:
     - body-changed-file-mention: list all files/directories that need to be mentioned as part of the violation
     - body-changed-file-mention: distinction between change file and directory in output
