@@ -6,6 +6,10 @@
 - Print rules and their options as part of debug mode
 - Dependency package bump to latest versions **[IN PROGRESS]**
 - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
+- Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases.
+- Make rule-id's case-insensitive
+- Test for different line-rule targets
+-
 
 # 0.7.0 Release
 - Developer convenience:
