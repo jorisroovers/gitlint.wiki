@@ -2,21 +2,28 @@
 **Start by quickly reviewing this page so that you are aware of all steps.**
 # Prepare the code for release
 1. Make sure gitlint is installed in develop mode
-```bash
-python setup.py develop
-```
+
+    ```bash
+    python setup.py develop
+    ```
+
 2. Run tests
-```bash
-./run_tests.sh -a
-# in vagrant
-./run_tests.sh --all-env
-```
-3. Check if docs build
-```bash
-mkdocs build
-```
-3. Bump the version number in ```gitlint/__init__.py```
-4. Update the CHANGELOG.md
+
+    ```bash
+     ./run_tests.sh -a
+     # in vagrant
+    ./run_tests.sh --all-env
+    ```
+
+3. Check that you've included the latest CLI output in the documentation homepage
+4. Check if docs build  
+
+    ```bash  
+    mkdocs build
+    ```  
+
+5. Bump the version number in ```gitlint/__init__.py```
+6. Update the CHANGELOG.md
 
 # Test the build
 ```bash
