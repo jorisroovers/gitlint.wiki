@@ -1,15 +1,19 @@
-# 0.8.0 Release (Aspirational)
-- Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
-- Rules for different attributes of the the commit message: author, date, etc **[IN PROGRESS]**
-- User defined rules **[IN PROGRESS]**
-- Pylint coverage on all python versions + part of testing in travis [DONE]
-- Print rules and their options as part of debug mode
-- Dependency package bump to latest versions **[IN PROGRESS]**
+# 0.9.0 Release (Future) #
+- Rules for different attributes of the the commit message: author, date, etc
 - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
-- Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases.
+
+# 0.8.0 Release (In progress) #
+- Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
+- User defined rules **[DONE]**
+- Proper unicode support **[IN PROGRESS]**
+- Important bugfixes **[IN PROGRESS]**
+- Package build tests
+- Pylint coverage on all python versions + part of testing in travis **[DONE]**
+- Print rules and their options as part of debug mode **[DONE]**
+- Dependency package bump to latest versions **[DONE]**
+- Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases. **[DONE]**
 - Make rule-id's case-insensitive
 - Test for different line-rule targets
--
 
 # 0.7.0 Release
 - Developer convenience:
