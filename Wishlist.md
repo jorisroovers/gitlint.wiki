@@ -1,6 +1,8 @@
 # 0.9.0 Release (Future) #
 - Rules for different attributes of the the commit message: author, date, etc
 - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
+- Python 3.6 support
+- Make rule-id's case-insensitive
 
 # 0.8.0 Release (In progress) #
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
@@ -12,7 +14,6 @@
 - Print rules and their options as part of debug mode **[DONE]**
 - Dependency package bump to latest versions **[DONE]**
 - Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases. **[DONE]**
-- Make rule-id's case-insensitive
 - Test for different line-rule targets
 
 # 0.7.0 Release
