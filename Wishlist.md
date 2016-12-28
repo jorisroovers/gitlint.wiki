@@ -71,6 +71,5 @@
    - Support ```gitlint-config``` in git commit messages to set any config
    - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
 - Misc:
-    - Allow ```target``` to be set as part of gitlint config
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
     - reimplement commit-msg hook in gitlint instead of doing the logic in bash (advantages: more easily unit test, more cross platform and cross shell, easier to use more complex logic in python).
