@@ -3,6 +3,7 @@
 - Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
 - Python 3.6 support
 - Make rule-id's case-insensitive
+- Ignore revert commits
 
 # 0.8.0 Release (In progress) #
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
