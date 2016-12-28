@@ -50,15 +50,11 @@
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
-    - Checking for Signed-Off-By lines: https://git.eclipse.org/r/Documentation/user-signedoffby.html
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
-    - Custom user specified rules. E.g. gitlint picking up any rule classes specified in ```GITLINT_PATH``` env variable.
-        - We would need to ensure that the rule names don't collide with the existing names. Also, rule id's would probably all need to start with e.g. 'U' from 'user-defined-rule'.
 - More rule options:
     - title-must-not-contain-word: case sensitive match
     - title-trailing-punctuation: define punctuation
     - int options should have min and max allowed values (this can be especially useful for when we implement user defined rules)
-- Ignore revert commits
 - Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 - Rule improvements:
     - body-changed-file-mention: list all files/directories that need to be mentioned as part of the violation
@@ -77,5 +73,4 @@
 - Misc:
     - Allow ```target``` to be set as part of gitlint config
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
-    - pypy support 
     - reimplement commit-msg hook in gitlint instead of doing the logic in bash (advantages: more easily unit test, more cross platform and cross shell, easier to use more complex logic in python).
