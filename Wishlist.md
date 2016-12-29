@@ -10,7 +10,7 @@
 - User defined rules **[DONE]**
 - Proper unicode support **[IN PROGRESS]**
 - Important bugfixes **[IN PROGRESS]**
-- Package build tests
+- Package build tests **[DONE]**
 - Pylint coverage on all python versions + part of testing in travis **[DONE]**
 - Print rules and their options as part of debug mode **[DONE]**
 - Dependency package bump to latest versions **[DONE]**
