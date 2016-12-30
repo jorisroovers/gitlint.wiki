@@ -107,9 +107,8 @@ source .venv27/bin/activate
 # Install
 gitlint # should not work
 pip install --no-cache-dir gitlint # no-cache-dir to disable caching (otherwise pip doesn't always find the new package)
+
 # Do some basic manual testing
-cd /vagrant
-./run_tests.sh -i
 cd /tmp/release-$RELEASE_VERSION/
 gitlint --version # should print the correct version
 rm -rf foo && git init foo && cd foo
