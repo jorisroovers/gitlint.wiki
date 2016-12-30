@@ -52,11 +52,13 @@ vagrant up
 vagrant ssh
 deactivate # deactivate current virtualenv
 
+# Set release variable for the next steps
+export RELEASE_VERSION="0.8.0"
 # Create virtualenv to test the release
-mkdir /tmp/release-0.1.0-test
-cd /tmp/release-0.1.0-test/
-virtualenv -p /usr/bin/python2.7 .venv
-source .venv/bin/activate
+mkdir /tmp/release-$RELEASE_VERSION-test
+cd /tmp/release-$RELEASE_VERSION-test/
+virtualenv -p /usr/bin/python2.7 .venv27
+source .venv27/bin/activate
 
 # Install
 gitlint # should not work
@@ -67,7 +69,7 @@ cd /vagrant
 # make sure the virtualenv of the new release is active
 ./run_tests.sh -i
 # Do some basic testing
-cd /tmp/release-0.1.0-test/
+cd /tmp/release-$RELEASE_VERSION-test/
 gitlint --version # should print the correct version
 git init foo && cd foo
 git config user.email foo@bar.com
@@ -94,11 +96,13 @@ vagrant up
 vagrant ssh
 deactivate # deactivate current virtualenv
 
+# Set release variable for the next steps
+export RELEASE_VERSION="0.8.0"
 # Create virtualenv to test the release
-mkdir /tmp/release-0.1.0
-cd /tmp/release-0.1.0/
-virtualenv -p /usr/bin/python2.7 .venv
-source .venv/bin/activate
+mkdir /tmp/release-$RELEASE_VERSION
+cd /tmp/release-$RELEASE_VERSION/
+virtualenv -p /usr/bin/python2.7 .venv27
+source .venv27/bin/activate
 
 # Install
 gitlint # should not work
@@ -106,7 +110,7 @@ pip install --no-cache-dir gitlint # no-cache-dir to disable caching (otherwise 
 # Do some basic testing
 cd /vagrant
 ./run_tests.sh -i
-cd /tmp/release-0.1.0/
+cd /tmp/release-$RELEASE_VERSION/
 gitlint --version # should print the correct version
 git init foo
 cd foo
