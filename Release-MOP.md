@@ -60,24 +60,25 @@ cd /tmp/release-$RELEASE_VERSION-test/
 virtualenv -p /usr/bin/python2.7 .venv27
 source .venv27/bin/activate
 
-# Install
+# Install (make sure the virtualenv of the new release is active)
 gitlint # should not work
 pip install -r /vagrant/requirements.txt # You can't always install dependencies from testpypi. Just make sure the setup.py file contains the same dependencies as requirements.txt
 pip install -i https://testpypi.python.org/pypi gitlint
-# Run qa tests
-cd /vagrant
-# make sure the virtualenv of the new release is active
-./run_tests.sh -i
-# Do some basic testing
+
+# Do some basic manual testing
 cd /tmp/release-$RELEASE_VERSION-test/
 gitlint --version # should print the correct version
 git init foo && cd foo
-git config user.email foo@bar.com
-git config user.name "Joris Roovers"
-git commit --allow-empty -m "WIP: foo"
+git config user.email foo@bar.com && git config user.name "Joris Roovers"
+git commit --allow-empty -m "WIP: föo"
 gitlint
+echo "WIP: föo2" | gitlint
 gitlint install-hook
-git commit --allow-empty -m "WIP: foo2"
+git commit --allow-empty -m "WIP: föo3"
+
+# Run qa tests
+pip install -r /vagrant/qa/requirements.txt
+./run_tests.sh -i
 ```
 
 # Release on pypi
