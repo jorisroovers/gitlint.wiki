@@ -24,6 +24,7 @@
 
 5. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
 6. Update the CHANGELOG.md
+7. Check if the ```long_description``` in setup.py requires updating
 
 # Test the build
 ```bash
