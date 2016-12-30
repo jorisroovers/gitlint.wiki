@@ -22,7 +22,7 @@
     mkdocs build
     ```  
 
-5. Bump the version number in ```gitlint/__init__.py```
+5. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
 6. Update the CHANGELOG.md
 
 # Test the build
