@@ -100,7 +100,7 @@ deactivate # deactivate current virtualenv
 export RELEASE_VERSION="0.8.0"
 export GITLINT_DIR=`pwd`
 # Create virtualenv to test the release
-mkdir /tmp/release-$RELEASE_VERSION &* cd /tmp/release-$RELEASE_VERSION/
+mkdir /tmp/release-$RELEASE_VERSION && cd /tmp/release-$RELEASE_VERSION/
 virtualenv -p /usr/bin/python2.7 .venv27
 source .venv27/bin/activate
 
