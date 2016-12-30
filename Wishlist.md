@@ -5,17 +5,16 @@
 - Make rule-id's case-insensitive
 - Ignore revert commits
 
-# 0.8.0 Release (In progress) #
+# 0.8.0 Release
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
 - User defined rules **[DONE]**
-- Proper unicode support **[IN PROGRESS]**
-- Important bugfixes **[IN PROGRESS]**
+- Proper unicode support **[DONE]**
+- Important bugfixes **[DONE]**
 - Package build tests **[DONE]**
 - Pylint coverage on all python versions + part of testing in travis **[DONE]**
 - Print rules and their options as part of debug mode **[DONE]**
 - Dependency package bump to latest versions **[DONE]**
 - Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases. **[DONE]**
-- Test for different line-rule targets
 
 # 0.7.0 Release
 - Developer convenience:
