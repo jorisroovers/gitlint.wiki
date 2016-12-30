@@ -12,7 +12,7 @@
     ```bash
      ./run_tests.sh -a
      # in vagrant
-    ./run_tests.sh --all-env
+    ./run_tests.sh -a --all-env
     ```
 
 3. Check that you've included the latest CLI output in the documentation homepage
@@ -28,7 +28,7 @@
 # Test the build
 ```bash
 # remove any previous builds
-rm -rf dist/
+./run_tests.sh --clean
 # check whether the builds work
 python setup.py sdist bdist_wheel
 # Now unzip the source distribution in ```dist/``` and check whether it contains all files
