@@ -84,7 +84,7 @@ pushd $GITLINT_DIR && ./run_tests.sh -i && popd
 # Release on pypi
 ```bash
 # remove any previous builds
-rm -rf dist/
+./run_tests.sh --clean
 # Do a rebuild and upload
 python setup.py sdist bdist_wheel upload -r pypi
 ```
