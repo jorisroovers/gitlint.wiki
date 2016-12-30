@@ -38,7 +38,7 @@ python setup.py sdist bdist_wheel
 Check this blog for good overall instructions: http://peterdowns.com/posts/first-time-with-pypi.html
 ```bash
 # remove any previous builds
-rm -rf dist/
+./run_tests.sh --clean
 # Do a rebuild and upload
 python setup.py sdist bdist_wheel upload -r pypitest
 ```
