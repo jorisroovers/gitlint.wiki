@@ -1,9 +1,10 @@
 # 0.9.0 Release (Future) #
 - Rules for different attributes of the the commit message: author, date, etc
-- Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14
-- Python 3.6 support
+- Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14 **[IN-PROGRESS]**
+- Python 3.6 support **[DONE]**
 - Make rule-id's case-insensitive
 - Ignore revert commits
+- Logger that logs info when ```--debug``` is enabled
 
 # 0.8.0 Release
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
@@ -60,6 +61,7 @@
     - body-changed-file-mention: distinction between change file and directory in output
 - Git hooks:
     - appending to an existing hook (after user confirmation)
+    - refactor hook to pure python (useful for testing, better cross shell and platform support)
 - Reporting:
     - ```--summary``` option: print out a summary at the end. Contains: number/type or errors
     - ```--count``` option: only print out the number of violations
