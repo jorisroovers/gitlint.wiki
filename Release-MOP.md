@@ -57,8 +57,7 @@ echo -e "Version: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR"
 
 # Create virtualenv to test the release
 mkdir /tmp/release-$RELEASE_VERSION-test && cd /tmp/release-$RELEASE_VERSION-test/
-virtualenv -p /usr/bin/python2.7 .venv27
-source .venv27/bin/activate
+virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
 
 # Install (make sure the virtualenv of the new release is active)
 gitlint # should not work
@@ -103,8 +102,7 @@ echo -e "Version: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR"
 
 # Create virtualenv to test the release
 mkdir /tmp/release-$RELEASE_VERSION && cd /tmp/release-$RELEASE_VERSION/
-virtualenv -p /usr/bin/python2.7 .venv27
-source .venv27/bin/activate
+virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
 
 # Install
 gitlint # should not work
