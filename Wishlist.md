@@ -1,10 +1,13 @@
 # 0.9.0 Release (Future) #
+- Unit and integration tests for ```--commits```
+- Logger that logs info when ```--debug``` is enabled
 - Rules for different attributes of the the commit message: author, date, etc
-- Specify the commit id of the commit to lint, e.g. ```--commit {SHA-hash}```, also see https://github.com/jorisroovers/gitlint/issues/14 **[IN-PROGRESS]**
-- Python 3.6 support **[DONE]**
 - Make rule-id's case-insensitive
 - Ignore revert commits
-- Logger that logs info when ```--debug``` is enabled
+
+# 0.8.1 Release #
+- Python 3.6 support **[DONE]**
+- Specify the commit id of the commit to lint, e.g. ```--commits {revspec}```, also see https://github.com/jorisroovers/gitlint/issues/14 **[DONE]**
 
 # 0.8.0 Release
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
