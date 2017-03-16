@@ -1,12 +1,10 @@
 # Creating a Release #
 **Start by quickly reviewing this page so that you are aware of all steps.**
 # Prepare the code for release
-1. Make sure gitlint is installed in develop mode
-
-    ```bash
-    python setup.py develop
-    ```
-
+1. On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
+   ```
+   deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && python setup.py develop
+   ```
 2. Run tests
 
     ```bash
@@ -54,8 +52,9 @@ vagrant up && vagrant ssh
 deactivate # deactivate current virtualenv
 
 # Set release variable for the next steps
-export RELEASE_VERSION="0.8.0"
-export GITLINT_DIR=`pwd`
+export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__`; export GITLINT_DIR=`pwd`
+echo "Version: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR"
+
 # Create virtualenv to test the release
 mkdir /tmp/release-$RELEASE_VERSION-test && cd /tmp/release-$RELEASE_VERSION-test/
 virtualenv -p /usr/bin/python2.7 .venv27
@@ -99,8 +98,9 @@ vagrant up && vagrant ssh
 deactivate # deactivate current virtualenv
 
 # Set release variable for the next steps
-export RELEASE_VERSION="0.8.0"
-export GITLINT_DIR=`pwd`
+export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__`; export GITLINT_DIR=`pwd`
+echo "Version: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR"
+
 # Create virtualenv to test the release
 mkdir /tmp/release-$RELEASE_VERSION && cd /tmp/release-$RELEASE_VERSION/
 virtualenv -p /usr/bin/python2.7 .venv27
