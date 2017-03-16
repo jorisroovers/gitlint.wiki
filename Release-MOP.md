@@ -52,11 +52,11 @@ vagrant up && vagrant ssh
 deactivate # deactivate current virtualenv
 
 # Set release variable for the next steps
-export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__"`; export GITLINT_DIR=`pwd`
-echo -e "Version: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR"
+export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__"`; export GITLINT_DIR=`pwd`; export GITLINT_TEST_DIR="/tmp/release-$RELEASE_VERSION"
+echo -e "RELEASE_VERSION: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR\nGITLINT_TEST_DIR: $GITLINT_TEST_DIR"
 
 # Create virtualenv to test the release
-mkdir /tmp/release-$RELEASE_VERSION-test && cd /tmp/release-$RELEASE_VERSION-test/
+mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
 virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
 
 # Install (make sure the virtualenv of the new release is active)
@@ -65,7 +65,7 @@ pip install -r $GITLINT_DIR/requirements.txt # You can't always install dependen
 pip install -i https://testpypi.python.org/pypi gitlint
 
 # Do some basic manual testing
-cd /tmp/release-$RELEASE_VERSION-test/
+cd $GITLINT_TEST_DIR
 gitlint --version # should print the correct version
 rm -rf foo && git init foo && cd foo
 git config user.email foo@bar.com && git config user.name "Joris Roovers"
@@ -79,6 +79,9 @@ git commit --allow-empty -m "WIP: föo4"
 # Run integration tests
 pip install -r $GITLINT_DIR/qa/requirements.txt
 pushd $GITLINT_DIR && ./run_tests.sh -i && popd
+
+# Cleanup
+cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
 # Release on pypi
@@ -97,11 +100,11 @@ vagrant up && vagrant ssh
 deactivate # deactivate current virtualenv
 
 # Set release variable for the next steps
-export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__"`; export GITLINT_DIR=`pwd`
-echo -e "Version: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR"
+export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__"`; export GITLINT_DIR=`pwd`; export GITLINT_TEST_DIR="/tmp/release-$RELEASE_VERSION"
+echo -e "RELEASE_VERSION: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR\nGITLINT_TEST_DIR: $GITLINT_TEST_DIR"
 
 # Create virtualenv to test the release
-mkdir /tmp/release-$RELEASE_VERSION && cd /tmp/release-$RELEASE_VERSION/
+mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
 virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
 
 # Install
@@ -109,7 +112,7 @@ gitlint # should not work
 pip install --no-cache-dir gitlint # no-cache-dir to disable caching (otherwise pip doesn't always find the new package)
 
 # Do some basic manual testing
-cd /tmp/release-$RELEASE_VERSION/
+cd $GITLINT_TEST_DIR
 gitlint --version # should print the correct version
 rm -rf foo && git init foo && cd foo
 git config user.email foo@bar.com && git config user.name "Joris Roovers"
@@ -124,6 +127,9 @@ git commit --allow-empty -m "WIP: föo4"
 # Run integration tests
 pip install -r $GITLINT_DIR/qa/requirements.txt
 pushd $GITLINT_DIR && ./run_tests.sh -i && popd
+
+# Cleanup
+cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
 # Push new docs
