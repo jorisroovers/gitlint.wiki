@@ -27,13 +27,15 @@
 7. Check if the ```long_description``` in setup.py requires updating
 
 # Test the build
-```bash
-# remove any previous builds
-./run_tests.sh --clean
-# check whether the builds work
-python setup.py sdist bdist_wheel
-# Now unzip the source distribution in ```dist/``` and check whether it contains all files
-```
+1. remove any previous builds
+    ```bash
+    ./run_tests.sh --clean
+    ```
+2. Check whether the builds work
+    ```bash
+    python setup.py sdist bdist_wheel
+    ```
+3. Now unzip the source distribution in ```dist/``` and check whether it contains all files
 
 # Test upload to testpypi.python.org 
 Check this blog for good overall instructions: http://peterdowns.com/posts/first-time-with-pypi.html
