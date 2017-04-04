@@ -5,7 +5,7 @@
 - Make rule-id's case-insensitive
 - Ignore revert commits
 - Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
-- Contrib rules
+- Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 
 # 0.8.1 Release #
 - Python 3.6 support **[DONE]**
@@ -49,7 +49,7 @@
 - Add python 2.7-3.4,3.5 badge on github page **[DONE]**
 
 
-#Future
+# Future
 
 - More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
@@ -60,7 +60,6 @@
     - title-must-not-contain-word: case sensitive match
     - title-trailing-punctuation: define punctuation
     - int options should have min and max allowed values (this can be especially useful for when we implement user defined rules)
-- Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 - Rule improvements:
     - body-changed-file-mention: list all files/directories that need to be mentioned as part of the violation
     - body-changed-file-mention: distinction between change file and directory in output
