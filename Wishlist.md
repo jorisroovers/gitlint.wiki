@@ -4,6 +4,7 @@
 - Rules for different attributes of the the commit message: author, date, etc
 - Make rule-id's case-insensitive
 - Ignore revert commits
+- Consider converting run_tests.sh to https://github.com/pyinvoke/invoke 
 
 # 0.8.1 Release #
 - Python 3.6 support **[DONE]**
