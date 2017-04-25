@@ -1,7 +1,8 @@
 # Creating a Release #
 **Start by quickly reviewing this page so that you are aware of all steps.**
 # Prepare the code for release
-1. On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
+1. Run tests on mac since these don't run properly in Travis. 
+   On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
    ```
    deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && python setup.py develop
    ```
