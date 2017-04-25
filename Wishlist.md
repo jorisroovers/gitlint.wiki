@@ -1,11 +1,15 @@
 # 0.9.0 Release (Future) #
-- Unit and integration tests for ```--commits```
-- Logger that logs info when ```--debug``` is enabled
+- More debug statements
 - Rules for different attributes of the the commit message: author, date, etc
 - Make rule-id's case-insensitive
 - Ignore revert commits
 - Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
 - Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
+- Fix remaining bugs related to --commits
+
+# 0.8.2 Release #
+- Unit and integration tests for ```--commits``` **[DONE]**
+- Logger that logs info when ```--debug``` is enabled **[DONE]**
 
 # 0.8.1 Release #
 - Python 3.6 support **[DONE]**
