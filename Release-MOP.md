@@ -158,7 +158,7 @@ git push --tags
 ```
 
 # Create a new release on git
-Go to the releases page and create a new release. Copy in changes from CHANGELOG.md
+Go to the releases page and create a new release. Copy in changes from the [raw CHANGELOG.md](https://raw.githubusercontent.com/jorisroovers/gitlint/master/CHANGELOG.md)
 
 # Bump version to dev
 1. Bump the version number in ```gitlint/__init__.py```
