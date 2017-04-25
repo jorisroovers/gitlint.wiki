@@ -53,7 +53,7 @@ vagrant up && vagrant ssh
 deactivate # deactivate current virtualenv
 
 # Set release variable for the next steps
-export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__"`; export GITLINT_DIR=`pwd`; export GITLINT_TEST_DIR="/tmp/release-$RELEASE_VERSION"
+export RELEASE_VERSION=`python -c "import gitlint; print gitlint.__version__"`; export GITLINT_DIR=`pwd`; export GITLINT_TEST_DIR="/tmp/release-test-$RELEASE_VERSION"
 echo -e "RELEASE_VERSION: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR\nGITLINT_TEST_DIR: $GITLINT_TEST_DIR"
 
 # Create virtualenv to test the release
