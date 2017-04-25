@@ -69,7 +69,7 @@ pip install -i https://testpypi.python.org/pypi gitlint
 cd $GITLINT_TEST_DIR
 gitlint --version # should print the correct version
 rm -rf foo && git init foo && cd foo
-git config user.email foo@bar.com && git config user.name "Joris Roovers"
+git config user.email foo@bar.com && git config user.name "John Doe"
 git commit --allow-empty -m "WIP: föo"
 gitlint
 echo "WIP: föo2" | gitlint
@@ -116,7 +116,7 @@ pip install --no-cache-dir gitlint # no-cache-dir to disable caching (otherwise 
 cd $GITLINT_TEST_DIR
 gitlint --version # should print the correct version
 rm -rf foo && git init foo && cd foo
-git config user.email foo@bar.com && git config user.name "Joris Roovers"
+git config user.email foo@bar.com && git config user.name "John Doe"
 
 git commit --allow-empty -m "WIP: föo"
 gitlint
