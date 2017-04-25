@@ -162,3 +162,14 @@ Go to the releases page and create a new release. Copy in changes from the [raw 
 
 # Bump version to dev
 1. Bump the version number in ```gitlint/__init__.py```
+```bash
+# From host system
+export NEW_VERSION="0.9.0dev"
+echo "__version__ = \"$NEW_VERSION\"" > gitlint/__init__.py && cat gitlint/__init__.py
+git add gitlint/__init__.py && git status && git diff --staged
+echo -e "Version bump to $NEW_VERSION\n\nBumped version to $NEW_VERSION." > /tmp/gitlint-$NEW_VERSION-version-bump-commitmsg
+git commit -F /tmp/gitlint-$NEW_VERSION-version-bump-commitmsg
+git show
+git push
+```
+
