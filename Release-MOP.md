@@ -82,7 +82,7 @@ pip install -r $GITLINT_DIR/qa/requirements.txt
 pushd $GITLINT_DIR && ./run_tests.sh -i && popd
 
 # Cleanup
-cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
+deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
 # Release on pypi
@@ -130,7 +130,7 @@ pip install -r $GITLINT_DIR/qa/requirements.txt
 pushd $GITLINT_DIR && ./run_tests.sh -i && popd
 
 # Cleanup
-cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
+deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
 # Push new docs
