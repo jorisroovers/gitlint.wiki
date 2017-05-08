@@ -60,6 +60,7 @@
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
+    - Config rules: rules that check values of ```git config``` commands
 - More rule options:
     - title-must-not-contain-word: case sensitive match
     - title-trailing-punctuation: define punctuation
