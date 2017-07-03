@@ -6,6 +6,7 @@
 - Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
 - Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 - Fix remaining bugs related to --commits
+- In https://github.com/jorisroovers/gitlint/blob/master/gitlint/git.py, we need to create a GitCommand context handler that can uniformly deal with exception handling for all git command execution
 
 # 0.8.2 Release #
 - Unit and integration tests for ```--commits``` **[DONE]**
