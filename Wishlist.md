@@ -1,5 +1,6 @@
-# 0.9.0 Release (Future) #
+# Next Release (Future) #
 - More debug statements
+- Documentation on how to integrate with Travis
 - Rules for different attributes of the the commit message: author, date, etc
 - Make rule-id's case-insensitive
 - Ignore revert commits
