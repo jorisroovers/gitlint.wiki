@@ -6,6 +6,24 @@
 2. Update the CHANGELOG.md
 3. Check if the ```long_description``` in setup.py requires updating
 4. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
+5. Make sure your ```~/.pypirc``` file looks like this:
+```ini
+[distutils]
+ index-servers =
+   pypi
+   pypitest
+
+[pypi]
+# No 'repository' key required here, only for pypitest
+username=xxx
+password=xxx
+
+[pypitest]
+repository=https://test.pypi.org/legacy/
+username=xxx
+password=xxx
+```
+
 
 # Final round of pre-release testing
 ## Code Tests
@@ -41,7 +59,7 @@
 3. Now unzip the source distribution in ```dist/``` and check whether it contains all files
 
 # Test upload to test.pypi.org 
-Decent info on how to upload to https://packaging.python.org/guides/using-testpypi/
+Decent info on how to upload to pypitest https://packaging.python.org/guides/using-testpypi/
 ```bash
 # remove any previous builds
 ./run_tests.sh --clean
