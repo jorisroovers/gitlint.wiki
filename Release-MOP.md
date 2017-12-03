@@ -1,6 +1,15 @@
-# Creating a Release #
 **Start by quickly reviewing this page so that you are aware of all steps.**
+
 # Prepare the code for release
+
+1. Check that you've included the latest CLI output in the documentation homepage
+2. Update the CHANGELOG.md
+3. Check if the ```long_description``` in setup.py requires updating
+4. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
+
+# Final round of pre-release testing
+## Code Tests
+
 1. Run tests on mac since these don't run properly in Travis. 
    On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
    ```
@@ -13,19 +22,14 @@
      # in vagrant
     ./run_tests.sh -a --all-env
     ```
-
-3. Check that you've included the latest CLI output in the documentation homepage
-4. Check if docs build  
+## Doc tests
+1. Check if docs build  
 
     ```bash  
     mkdocs build
     ```  
 
-5. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
-6. Update the CHANGELOG.md
-7. Check if the ```long_description``` in setup.py requires updating
-
-# Test the build
+## Manual Build tests
 1. remove any previous builds
     ```bash
     ./run_tests.sh --clean
