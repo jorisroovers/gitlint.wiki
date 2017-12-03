@@ -114,9 +114,12 @@ deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```bash
 # remove any previous builds
 ./run_tests.sh --clean
-# Do a rebuild and upload
-python setup.py sdist bdist_wheel upload -r pypi
+# Do a rebuild
+python setup.py sdist bdist_wheel
+# Upload to pypitest 
+twine upload dist/*
 ```
+
 Check package at https://pypi.python.org/pypi/gitlint/
 
 # Test installation of released package
