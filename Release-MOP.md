@@ -40,15 +40,18 @@
     ```
 3. Now unzip the source distribution in ```dist/``` and check whether it contains all files
 
-# Test upload to testpypi.python.org 
-Check this blog for good overall instructions: http://peterdowns.com/posts/first-time-with-pypi.html
+# Test upload to test.pypi.org 
+Decent info on how to upload to https://packaging.python.org/guides/using-testpypi/
 ```bash
 # remove any previous builds
 ./run_tests.sh --clean
-# Do a rebuild and upload
-python setup.py sdist bdist_wheel upload -r pypitest
+# Do a rebuild
+python setup.py sdist bdist_wheel
+# Upload to pypitest 
+twine upload -r pypitest dist/*
 ```
-Check if package is properly uploaded and documentation looks good at: https://testpypi.python.org/pypi/gitlint/
+
+Check if package is properly uploaded and documentation looks good at: https://test.pypi.org/project/gitlint/
 
 # Test installation of test package
 ```bash
@@ -67,7 +70,7 @@ virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
 # Install (make sure the virtualenv of the new release is active)
 gitlint # should not work
 pip install -r $GITLINT_DIR/requirements.txt # You can't always install dependencies from testpypi. Just make sure the setup.py file contains the same dependencies as requirements.txt
-pip install -i https://testpypi.python.org/pypi gitlint
+pip install -i https://test.pypi.org/simple/ gitlint
 
 # Do some basic manual testing
 cd $GITLINT_TEST_DIR
