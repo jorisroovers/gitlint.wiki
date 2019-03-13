@@ -160,8 +160,20 @@ git config user.email foo@bar.com && git config user.name "John Doe"
 
 git commit --allow-empty -m "WIP: föo"
 gitlint
+# Expected:
+# 1: T5 Title contains the word 'WIP' (case-insensitive): "WIP: föo"
+# 3: B6 Body message is missing
+
 echo "WIP: föo2" | gitlint
+# Expected:
+# 1: T5 Title contains the word 'WIP' (case-insensitive): "WIP: föo2"
+# 3: B6 Body message is missing
+
 echo "föo3" | gitlint -c title-max-length.line-length=2
+# Expected:
+# 1: T1 Title exceeds max length (4>2): "föo3"
+# 3: B6 Body message is missing
+
 gitlint install-hook
 git commit --allow-empty -m "WIP: föo4"
 
