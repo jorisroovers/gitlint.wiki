@@ -56,7 +56,7 @@ password=xxx
     ```bash
     python setup.py sdist bdist_wheel
     ```
-3. Now unzip the source distribution in ```dist/``` and check whether it contains all files
+3. Now extract the source distribution in ```dist/``` and check whether it contains all files
 
 # Test upload to test.pypi.org 
 Decent info on how to upload to pypitest https://packaging.python.org/guides/using-testpypi/
