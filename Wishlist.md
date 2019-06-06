@@ -4,6 +4,7 @@ Note there's a bunch of ideas under the Future title at the bottom of this page,
 
 - Consider using https://docusaurus.io/en/
 - Documentation on how to integrate with Travis
+- Add link to docs in CLI help/debug
 - Rules for different attributes of the the commit message: date, etc
 - Make rule-id's case-insensitive
 - Determine dev versions based on git-sha
