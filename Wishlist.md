@@ -2,6 +2,7 @@
 Note there's a bunch of ideas under the Future title at the bottom of this page, the ones here are just somewhat 
 "prioritized" for the next release.
 
+- Drop python 3.3 support
 - Add link to docs in CLI help/debug
 - Move test running to docker
 - Replace all instances of abspath with realpath, remove hardcoded forward slashes (for future windows compatibility)
