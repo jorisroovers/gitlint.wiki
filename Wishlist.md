@@ -1,4 +1,4 @@
-# 0.12 release (Future) #
+# 0.12.0 Release (Future) #
 Note there's a bunch of ideas under the Future title at the bottom of this page, the ones here are just somewhat 
 "prioritized" for the next release.
 
