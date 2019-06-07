@@ -8,6 +8,7 @@ Note there's a bunch of ideas under the Future title at the bottom of this page,
 - Rules for different attributes of the the commit message: date, etc
 - Make rule-id's case-insensitive
 - Determine dev versions based on git-sha
+- Replace all instances of abspath with realpath, remove hardcoded forward slashes (for future windows compatibility)
 - Ignore revert commits
 - Update (test) dependencies (incl PyPy version)
 - Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
