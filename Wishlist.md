@@ -2,17 +2,17 @@
 Note there's a bunch of ideas under the Future title at the bottom of this page, the ones here are just somewhat 
 "prioritized" for the next release.
 
-- Drop python 3.3 support
-- Add pypy3 support
-- Github issue templates
-- Add link to docs in CLI help/debug
-- Move test running to docker
-- Replace all instances of abspath with realpath, remove hardcoded forward slashes (for future windows compatibility)
-- Add Contrib Rule for ConventionalCommits #84 **[DONE]**
-- Update (test) dependencies (incl PyPy version)
-- Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By). **[DONE]**
-- Docs for contrib rules **[DONE]**
-- Git worktree fix #68
+- [ ] Drop python 3.3 support
+- [ ] Add pypy3 support
+- [ ] Github issue templates
+- [ ] Add link to docs in CLI help/debug
+- [ ] Move test running to docker
+- [ ] Replace all instances of abspath with realpath, remove hardcoded forward slashes (for future windows compatibility)
+- [x] Add Contrib Rule for ConventionalCommits #84
+- [ ] Update (test) dependencies (incl PyPy version)
+- [x] Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
+- [x] Docs for contrib rules
+- [ ] Git worktree fix #68
 
 # 0.9.0 Release #
 - More debug statements **[DONE]**
