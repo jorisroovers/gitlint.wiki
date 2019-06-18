@@ -3,6 +3,7 @@ Note there's a bunch of ideas under the Future title at the bottom of this page,
 "prioritized" for the next release.
 
 - [ ] Drop python 3.3 support
+_ ascii cinema gif
 - [ ] Add pypy3 support
 - [ ] Github issue templates
 - [ ] Add link to docs in CLI help/debug
