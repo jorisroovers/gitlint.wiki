@@ -2,18 +2,20 @@
 Note there's a bunch of ideas under the Future title at the bottom of this page, the ones here are just somewhat 
 "prioritized" for the next release.
 
-- [ ] Drop python 3.3 support
-- [ ] ascii cinema gif
-- [ ] Add pypy3 support
+- [x] Drop python 3.3 support
+- [ ] Ascii cinema gif
+- [x] Add pypy3 support
 - [ ] Github issue templates
+- [ ] Test and merge #87 
 - [ ] Add link to docs in CLI help/debug
 - [ ] Move test running to docker
-- [ ] Replace all instances of abspath with realpath, remove hardcoded forward slashes (for future windows compatibility)
+- [x] Replace all instances of abspath with realpath, remove hardcoded forward slashes (for future windows compatibility)
 - [x] Add Contrib Rule for ConventionalCommits #84
-- [ ] Update (test) dependencies (incl PyPy version)
+- [x] Update (test) dependencies (incl PyPy version)
 - [x] Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 - [x] Docs for contrib rules
 - [ ] Git worktree fix #68
+- [ ] Update docs: typo fixes, pre-commit clarifications (#86), ...
 
 # 0.9.0 Release #
 - More debug statements **[DONE]**
@@ -75,6 +77,7 @@ Note there's a bunch of ideas under the Future title at the bottom of this page,
 - Documentation on how to integrate with Travis
 - Determine dev versions based on git-sha
 - Ignore revert commits (maybe)
+- Expected files based on yaml (that also check exit_code in test_cli)
 
 - More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
