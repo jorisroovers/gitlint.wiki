@@ -6,7 +6,7 @@ Note there's a bunch of ideas under the Future title at the bottom of this page,
 - [ ] Ascii cinema gif
 - [x] Add pypy3 support
 - [ ] Github issue templates
-- [] git_commentchar -> does it need support for target dir?
+- [x] git_commentchar -> does it need support for target dir? #59,#70
 - [ ] Test and merge #87 
 - [ ] Add link to docs in CLI help/debug
 - [ ] Move test running to docker
