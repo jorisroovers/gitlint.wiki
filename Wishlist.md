@@ -15,7 +15,7 @@ Note there's a bunch of ideas under the Future title at the bottom of this page,
 - [x] Update (test) dependencies (incl PyPy version)
 - [x] Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 - [x] Docs for contrib rules
-- [ ] Git worktree fix #68
+- [x] Git worktree fix #68
 - [ ] Update docs: typo fixes, pre-commit clarifications (#86), ...
 
 # 0.9.0 Release #
