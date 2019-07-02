@@ -4,20 +4,21 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 # 0.12.0 Release (Future) #
 
 - [x] Drop python 3.3 support
-- [ ] Ascii cinema gif
+- [ ] ~[Ascii cinema gif](https://github.com/jorisroovers/gitlint/wiki/svg-term-cli)~
 - [x] Add pypy3 support
-- [ ] Github issue templates
+- [x] Github issue templates
 - [x] git_commentchar -> does it need support for target dir? #59,#70
-- [ ] Test and merge #87 
-- [ ] Add link to docs in CLI help/debug
+- [ ] Test and merge #89, close #87
+- [x] Add link to docs in CLI help/debug
 - [ ] Move test running to docker
+   - [Being evaluated](https://github.com/jorisroovers/gitlint/commit/6fb567b2238f87abe3c032fafd804d2bb7227e10), might be slower for development
 - [x] Replace all instances of abspath with realpath, remove hardcoded forward slashes (for future windows compatibility)
 - [x] Add Contrib Rule for ConventionalCommits #84
 - [x] Update (test) dependencies (incl PyPy version)
 - [x] Have a set of "contrib" rules: rules that are user-contributed and/or are not useful for everyone. These are disabled by default and need to be explicitly enabled (e.g.: Sign-Off-By).
 - [x] Docs for contrib rules
 - [x] Git worktree fix #68
-- [ ] Update docs: typo fixes, pre-commit clarifications (#86), ...
+- [x] Update docs: typo fixes, pre-commit clarifications (#86), ...
 
 # 0.9.0 Release #
 - More debug statements **[DONE]**
