@@ -1,6 +1,7 @@
+NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
+
+
 # 0.12.0 Release (Future) #
-Note there's a bunch of ideas under the Future title at the bottom of this page, the ones here are just somewhat 
-"prioritized" for the next release.
 
 - [x] Drop python 3.3 support
 - [ ] Ascii cinema gif
