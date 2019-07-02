@@ -1,5 +1,5 @@
 To install/try it with gitlint:
-```
+```sh
 tools/create-test-repo.sh
 virtualenv .venv && source .venv/bin/activate
 pip install pre-commit
@@ -8,5 +8,5 @@ echo "\
     rev:  master
     hooks:
     -   id: gitlint
-" > .pre-commit-hooks.yaml && cat .pre-commit-hooks.yaml
+" > .pre-commit-config.yaml && cat .pre-commit-config.yaml
 pre-commit install
