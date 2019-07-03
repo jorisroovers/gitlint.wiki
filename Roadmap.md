@@ -81,6 +81,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - Determine dev versions based on git-sha
 - Ignore revert commits (maybe)
 - Expected files based on yaml (that also check exit_code in test_cli)
+- Migrate to Azure pipelines?
+- Log extra output in tests (especially useful to log result.output in test_cli.py)
 
 - More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
