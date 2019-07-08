@@ -8,7 +8,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Add pypy3 support
 - [x] Github issue templates
 - [x] git_commentchar -> does it need support for target dir? #59,#70
-- [ ] Test and merge #89, close #87
+- [x] Test and merge #89, close #87
 - [x] Add link to docs in CLI help/debug
 - [ ] Move test running to docker
    - [Being evaluated](https://github.com/jorisroovers/gitlint/commit/6fb567b2238f87abe3c032fafd804d2bb7227e10), might be slower for development
