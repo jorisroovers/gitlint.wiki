@@ -9,7 +9,7 @@
 5. Make sure your ```~/.pypirc``` file looks like this:
 ```ini
 [distutils]
- index-servers =
+index-servers =
    pypi
    pypitest
 
