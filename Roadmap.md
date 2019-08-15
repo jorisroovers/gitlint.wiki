@@ -1,5 +1,8 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
+# 0.13.0 (Future) #
+- Revert commits #99
+- Refactor rules out of the LintConfig -> RuleCollection?
 
 # 0.12.0 Release (Future) #
 
