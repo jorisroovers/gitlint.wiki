@@ -2,9 +2,10 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # 0.13.0 (Future) #
 - Revert commits #99
+- Consider using black for formatting
 - Refactor rules out of the LintConfig -> RuleCollection?
 
-# 0.12.0 Release (Future) #
+# 0.12.0 Release (2019-07-15) #
 
 - [x] Drop python 3.3 support
 - [ ] ~[Ascii cinema gif](https://github.com/jorisroovers/gitlint/wiki/svg-term-cli)~
