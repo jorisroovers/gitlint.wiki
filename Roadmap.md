@@ -4,6 +4,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - Revert commits #99
 - Consider using black for formatting
 - Refactor rules out of the LintConfig -> RuleCollection?
+- Doc updates (better document sample config)
 
 # 0.12.0 Release (2019-07-15) #
 
