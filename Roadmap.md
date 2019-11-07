@@ -2,10 +2,10 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
-- [] Python 3.8 support
-- [] Consider using black for formatting
-- [] Refactor rules out of the LintConfig -> RuleCollection?
-- [] Doc updates (better document sample config)
+- [ ] Python 3.8 support
+- [ ] Consider using black for formatting
+- [ ] Refactor rules out of the LintConfig -> RuleCollection?
+- [ ] Doc updates (better document sample config)
 
 # 0.12.0 Release (2019-07-15) #
 
