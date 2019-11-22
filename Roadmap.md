@@ -4,6 +4,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Revert commits #99
 - [x] Python 3.8 support
 - [ ] Determine git branches: #105
+  - This should happen only on-demand using property and result should be cached.
+  - Similarly, we might want to do the same for changed-files.
 - [ ] Fix staged files: #107
 - [ ] Consider using black for formatting
 - [ ] Refactor rules out of the LintConfig -> RuleCollection?
