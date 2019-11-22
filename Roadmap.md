@@ -2,7 +2,9 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
-- [ ] Python 3.8 support
+- [x] Python 3.8 support
+- [ ] Determine git branches: #105
+- [ ] Fix staged files: #107
 - [ ] Consider using black for formatting
 - [ ] Refactor rules out of the LintConfig -> RuleCollection?
 - [ ] Doc updates (better document sample config)
