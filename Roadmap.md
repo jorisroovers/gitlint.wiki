@@ -6,6 +6,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Determine git branches: #105
   - This should happen only on-demand using property and result should be cached.
   - Similarly, we might want to do the same for changed-files.
+  - Should introduce concept of a LocalGitCommit which uses late evaluation to determine requested info and caches results
 - [ ] Fix staged files: #107
 - [ ] Consider using black for formatting
 - [ ] Refactor rules out of the LintConfig -> RuleCollection?
