@@ -45,26 +45,26 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - Unit and integration tests for ```--commits``` **[DONE]**
 - Logger that logs info when ```--debug``` is enabled **[DONE]**
 
-# 0.8.1 Release #
+# 0.8.1
 - Python 3.6 support **[DONE]**
 - Specify the commit id of the commit to lint, e.g. ```--commits {revspec}```, also see https://github.com/jorisroovers/gitlint/issues/14 **[DONE]**
 
-# 0.8.0 Release
+# 0.8.0
 - Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
-- User defined rules **[DONE]**
-- Proper unicode support **[DONE]**
-- Important bugfixes **[DONE]**
-- Package build tests **[DONE]**
-- Pylint coverage on all python versions + part of testing in travis **[DONE]**
-- Print rules and their options as part of debug mode **[DONE]**
-- Dependency package bump to latest versions **[DONE]**
-- Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases. **[DONE]**
+[x] User defined rules **[DONE]**
+[x] Proper unicode support **[DONE]**
+[x] Important bugfixes **[DONE]**
+[x] Package build tests **[DONE]**
+[x] Pylint coverage on all python versions + part of testing in travis **[DONE]**
+[x] Print rules and their options as part of debug mode **[DONE]**
+[x] Dependency package bump to latest versions **[DONE]**
+[x] Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases. **[DONE]**
 
-# 0.7.0 Release
+# 0.7.0
 - Developer convenience:
     - Integration tests **[DONE]**
 - Bugfixes:
-  - Support for Attlassian SourceTree **[DONE]**
+  [x] Support for Attlassian SourceTree **[DONE]**
   - Hook fix: remove -e option from read **[DONE]**
   - Print commit message on abort (or allow to edit) **[DONE]**
 - Support for python 2.6 **[DONE]**
@@ -75,8 +75,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
    - gitlint generate-config on the Configuration documentation page **[DONE]**
 
 
-# 0.6.0 Release
-- color output for commit hook **[DONE]**
+# 0.6.0
+[x] color output for commit hook **[DONE]**
 - Work on a different git repo than the current directory: ```--target``` parameter. **[DONE]**
   - Take the ```--target``` parameter into account for ```--install-hook``` and ```--uninstall-hook``` options
   - Change the error message when the target directory is not a git repo depending on whether it's the current dir or not
@@ -87,7 +87,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - Add python 2.7-3.4,3.5 badge on github page **[DONE]**
 
 
-# Future
+# Future ideas
 
 - Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
 - Rules for different attributes of the the commit message: date, etc
