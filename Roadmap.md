@@ -1,5 +1,8 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
+# 0.14.0 (Future) #
+- Re-implement the git commit message hook in Python. Solves #94 and just better in general
+
 # 0.13.0 (Future) #
 - [x] Revert commits #99
 - [x] Python 3.8 support
@@ -8,8 +11,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
   - Similarly, we might want to do the same for changed-files.
   - Should introduce concept of a LocalGitCommit which uses late evaluation to determine requested info and caches results
 - [ ] Fix staged files: #107
-- [ ] Consider using black for formatting
-- [ ] Refactor rules out of the LintConfig -> RuleCollection?
+- [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults
+- [x] Refactor rules out of the LintConfig -> RuleCollection?
 - [ ] Doc updates (better document sample config)
 - [ ] Docker image for users
 
