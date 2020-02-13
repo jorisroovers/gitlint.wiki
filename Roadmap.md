@@ -1,7 +1,7 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
 # 0.14.0 (Future) #
-- Re-implement the git commit message hook in Python. Solves #94 and just better in general
+- Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
