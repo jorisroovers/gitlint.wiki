@@ -2,14 +2,12 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # 0.14.0 (Future) #
 - Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
+- Make LocalGitContext which does on-demand loading+caching of the git context, similar to how GitCommit does it. This would allow for efficient fetching additional information from the current local git repo like: current active branch, git config values, and more. The `git_commentchar` function is actually an existing example that would fit this use-case
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
 - [x] Python 3.8 support
 - [ ] Determine git branches: #105
-  - This should happen only on-demand using property and result should be cached.
-  - Similarly, we might want to do the same for changed-files.
-  - Should introduce concept of a LocalGitCommit which uses late evaluation to determine requested info and caches results
 - [ ] Fix staged files: #107
 - [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults
 - [x] Refactor rules out of the LintConfig -> RuleCollection?
