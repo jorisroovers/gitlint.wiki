@@ -8,7 +8,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 # 0.13.0 (Future) #
 - [x] Revert commits #99
 - [x] Python 3.8 support
-- [ ] Determine git branches: #105
+- [x] Determine git branches: #105
 - [ ] Fix staged files: #107
 - [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults
 - [x] Refactor rules out of the LintConfig -> RuleCollection?
