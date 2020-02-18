@@ -2,18 +2,19 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # 0.14.0 (Future) #
 - [ ] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
-- [ ] Make LocalGitContext which does on-demand loading+caching of the git context, similar to how GitCommit does it. This would allow for efficient fetching additional information from the current local git repo like: current active branch, git config values, and more. The `git_commentchar` function is actually an existing example that would fit this use-case
+- [x] Make LocalGitContext which does on-demand loading+caching of the git context, similar to how GitCommit does it. This would allow for efficient fetching additional information from the current local git repo like: current active branch, git config values, and more. The `git_commentchar` function is actually an existing example that would fit this use-case
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
 - [x] Python 3.8 support
-- [x] Determine git branches: #105
-- [ ] Fix staged files: #107
+- [x] Determine git branches: #108
+- [ ] Fix staged files: #105
 - [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults
 - [x] Refactor rules out of the LintConfig -> RuleCollection?
 - [ ] Doc updates (better document sample config)
 - [ ] Docker image for users
+- [ ] Explore github marketplace 
 
 # 0.12.0 Release (2019-07-15) #
 
