@@ -4,6 +4,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
+- [ ] Debug: log all git commands
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
