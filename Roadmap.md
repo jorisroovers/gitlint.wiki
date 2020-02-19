@@ -12,7 +12,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Determine git branches: #108
 - [x] Make LocalGitContext which does on-demand loading+caching of the git context, similar to how GitCommit does it. This would allow for efficient fetching additional information from the current local git repo like: current active branch, git config values, and more. The `git_commentchar` function is actually an existing example that would fit this use-case
 - [ ] Fix staged files: #105
-- [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults
+- [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults (should document this better, since it's likely this will be revisited)
 - [x] Refactor rules out of the LintConfig -> RuleCollection?
 - [ ] Doc updates (better document sample config)
 - [ ] Docker image for users
