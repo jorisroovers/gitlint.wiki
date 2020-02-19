@@ -16,7 +16,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Refactor rules out of the LintConfig -> RuleCollection?
 - [ ] Doc updates (better document sample config)
 - [ ] Docker image for users
-- [ ] Explore github marketplace 
+- [ ] Explore github marketplace
+- [ ] general code cleanup
 - [ ] Fix debug output: branches, changed_files
 - [ ] Fix gitcontext (in)equality tests + extend equality check to include new attributes
 
