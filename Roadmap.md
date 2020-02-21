@@ -15,6 +15,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Fix staged files: #105
 - [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults (should document this better, since it's likely this will be revisited)
 - [x] Refactor rules out of the LintConfig -> RuleCollection?
+- [x] Tests Cleanup
 - [ ] Doc updates (better document sample config)
 - [ ] Docker image for users
 - [ ] Explore github marketplace
