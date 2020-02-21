@@ -5,7 +5,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 - [ ] Debug: log all git commands
-- [ ] Unit Tests: add equality tests for `LintConfig`, `Rule`, `RuleViolation`
+- [ ] Unit Tests: add equality tests for `LintConfig`
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
