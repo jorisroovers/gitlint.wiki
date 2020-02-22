@@ -20,3 +20,10 @@ pre-commit install --hook-type commit-msg
 # To run hooks
 pre-commit run
 pre-commit run gitlint --hook-stage commit-msg --commit-msg-filename .git/COMMIT_EDITMSG
+```
+In the background, precommit will download your repo to `~/.cache/pre-commit/<randomname>/...`
+```sh
+# To try something out (i.e. different gitlint invocation)
+# Edit pre-commit file (not that actual repo name can change
+vim  ~/.cache/pre-commit/repovpt2sdmn/.pre-commit-hooks.yaml
+```
