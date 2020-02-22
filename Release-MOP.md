@@ -202,7 +202,7 @@ docker login -u jorisroovers
 docker push jorisroovers/gitlint:$GITLINT_VERSION
 
 # Remove local copy
-docker rm jorisroovers/gitlint:$GITLINT_VERSION
+docker image rm -f jorisroovers/gitlint:$GITLINT_VERSION
 
 # Pull image from dockerhub and test again
 docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
