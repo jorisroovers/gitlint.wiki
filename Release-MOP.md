@@ -195,7 +195,7 @@ docker rm jorisroovers/gitlint:$GITLINT_VERSION # remove any previous builds
 docker build --build-arg GITLINT_VERSION=$GITLINT_VERSION -t jorisroovers/gitlint:0.12.0 .
 
 docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
-docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION
+docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --debug
 
 # Login and push to dockerhub
 docker login -u jorisroovers
@@ -203,6 +203,10 @@ docker push jorisroovers/gitlint:$GITLINT_VERSION
 
 # Remove local copy
 docker rm jorisroovers/gitlint:$GITLINT_VERSION
+
+# Pull image from dockerhub and test again
+docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
+docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --debug
 ```
 
 # Push new docs
