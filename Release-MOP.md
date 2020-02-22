@@ -185,6 +185,24 @@ pushd $GITLINT_DIR && ./run_tests.sh -i && popd
 deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
+# Publish Docker Image
+```sh
+# NOTE: These docker images perform a 'pip install', so its assumed that 
+# the version passed via `GITLINT_VERSION` is available for installation on pypi.
+export GITLINT_VERSION="0.12.0"
+docker build --build-arg GITLINT_VERSION=$GITLINT_VERSION -t jorisroovers/gitlint:0.12.0 .
+
+docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
+docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION
+
+# Login and push to dockerhub
+docker login -u jorisroovers
+docker push jorisroovers/gitlint:$GITLINT_VERSION
+
+# Remove local copy
+docker rm jorisroovers/gitlint:$GITLINT_VERSION
+```
+
 # Push new docs
 ```
 mkdocs gh-deploy
