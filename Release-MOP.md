@@ -2,11 +2,12 @@
 
 # Prepare the code for release
 
-1. Check that you've included the latest CLI output in the documentation homepage
-2. Update the CHANGELOG.md
-3. Check if the ```long_description``` in setup.py requires updating
-4. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
-5. Make sure your ```~/.pypirc``` file looks like this:
+1. Do basic manual testing on Windows! 
+2. Check that you've included the latest CLI output in the documentation homepage
+3. Update the CHANGELOG.md
+4. Check if the ```long_description``` in setup.py requires updating
+5. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
+6. Make sure your ```~/.pypirc``` file looks like this:
 ```ini
 [distutils]
 index-servers =
