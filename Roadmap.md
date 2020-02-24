@@ -9,6 +9,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
 # 0.13.0 (Future) #
+- [ ] Release it!
 - [x] Revert commits #99
 - [x] Python 3.8 support
 - [x] Determine git branches: #108
@@ -17,12 +18,12 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Consider using black for formatting -> decided not to for now, don't 100% like the defaults (should document this better, since it's likely this will be revisited)
 - [x] Refactor rules out of the LintConfig -> RuleCollection?
 - [x] Tests Cleanup
-- [ ] Doc updates (better document sample config)
-- [ ] Docker image for users
-- [ ] Explore github marketplace
-- [ ] General Code Cleanup
+- [x] Doc updates (better document sample config)
+- [x] Docker image for users
+- [x] Explore github marketplace, use GH actions
+- [x] General Code Cleanup
 - [x] Fix debug output: branches, changed_files
-- [ ] Fix gitcontext (in)equality tests + extend equality check to include new attributes
+- [x] Fix gitcontext (in)equality tests + extend equality check to include new attributes
 
 # 0.12.0 Release (2019-07-15) #
 
