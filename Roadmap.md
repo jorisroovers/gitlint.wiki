@@ -6,6 +6,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 - [ ] Debug: log all git commands
 - [ ] Unit Tests: add equality tests for `LintConfig`
+- [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
 # 0.13.0 (Future) #
 - [x] Revert commits #99
