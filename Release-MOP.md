@@ -215,8 +215,11 @@ docker push jorisroovers/gitlint:$GITLINT_VERSION
 docker push jorisroovers/gitlint:latest
 # Check results at https://hub.docker.com/r/jorisroovers/gitlint/tags
 
-# Remove local copy
+# Remove local copies
 docker image rm -f jorisroovers/gitlint:$GITLINT_VERSION
+docker image rm -f jorisroovers/gitlint:latest
+docker image rm -f jorisroovers/gitlint
+
 
 # Pull image from dockerhub and test again
 docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
