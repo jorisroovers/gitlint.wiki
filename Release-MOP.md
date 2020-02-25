@@ -196,7 +196,7 @@ deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```sh
 # NOTE: These docker images perform a 'pip install', so its assumed that 
 # the version passed via `GITLINT_VERSION` is available for installation on pypi.
-export GITLINT_VERSION="0.12.0"
+export GITLINT_VERSION="0.13.0"; echo $GITLINT_VERSION
 docker rm jorisroovers/gitlint:$GITLINT_VERSION # remove any previous builds
 docker build --build-arg GITLINT_VERSION=$GITLINT_VERSION -t jorisroovers/gitlint:0.12.0 .
 
