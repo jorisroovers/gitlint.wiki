@@ -199,13 +199,21 @@ deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 export GITLINT_VERSION="0.13.0"; echo $GITLINT_VERSION
 docker rm jorisroovers/gitlint:$GITLINT_VERSION # remove any previous builds
 docker build --build-arg GITLINT_VERSION=$GITLINT_VERSION -t jorisroovers/gitlint:$GITLINT_VERSION .
+docker build --build-arg GITLINT_VERSION=$GITLINT_VERSION -t jorisroovers/gitlint:latest .
 
+# Local copy Sanity test
 docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
 docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --debug
+docker run -v $(pwd):/repo jorisroovers/gitlint:latest --version
+docker run -v $(pwd):/repo jorisroovers/gitlint:latest --debug
+docker run -v $(pwd):/repo jorisroovers/gitlint --version
+docker run -v $(pwd):/repo jorisroovers/gitlint --debug
 
 # Login and push to dockerhub
 docker login -u jorisroovers
 docker push jorisroovers/gitlint:$GITLINT_VERSION
+docker push jorisroovers/gitlint:latest
+# Check results at https://hub.docker.com/r/jorisroovers/gitlint/tags
 
 # Remove local copy
 docker image rm -f jorisroovers/gitlint:$GITLINT_VERSION
@@ -213,6 +221,10 @@ docker image rm -f jorisroovers/gitlint:$GITLINT_VERSION
 # Pull image from dockerhub and test again
 docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
 docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --debug
+docker run -v $(pwd):/repo jorisroovers/gitlint:latest --version
+docker run -v $(pwd):/repo jorisroovers/gitlint:latest --debug
+docker run -v $(pwd):/repo jorisroovers/gitlint --version
+docker run -v $(pwd):/repo jorisroovers/gitlint --debug
 ```
 
 # Push new docs
