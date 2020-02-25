@@ -2,7 +2,7 @@
 
 # Prepare the code for release
 
-1. Do basic manual testing on Windows! 
+1. Do basic [Manual testing on Windows](https://github.com/jorisroovers/gitlint/wiki/Windows-manual-testing)! 
 2. Check that you've included the latest CLI output in the documentation homepage
 3. Update the CHANGELOG.md
 4. Check if the ```long_description``` in setup.py requires updating
