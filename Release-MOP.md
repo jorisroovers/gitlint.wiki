@@ -245,7 +245,7 @@ Template commit message:
 Full Release details in CHANGELOG.md.
 ```
 
-**WAIT FOR [TRAVIS CI](https://travis-ci.org/jorisroovers/gitlint) TO FINISH TESTING**
+**WAIT FOR [CI](https://github.com/jorisroovers/gitlint/actions) TO FINISH TESTING**
 
 # Tag git commit
 ```bash
