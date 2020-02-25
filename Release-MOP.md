@@ -255,3 +255,5 @@ git show
 git push
 ```
 
+# Make sure to shutdown any AWS Windows testing VMs
+
