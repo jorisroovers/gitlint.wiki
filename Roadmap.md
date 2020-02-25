@@ -4,7 +4,9 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
-- [ ] Debug: log all git commands
+- [ ] Debug: 
+   - [ ] log all git commands
+   - [ ] log gitlint.util.DEFAULT_ENCODING
 - [ ] Unit Tests: add equality tests for `LintConfig`
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
