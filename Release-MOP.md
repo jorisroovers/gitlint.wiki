@@ -16,6 +16,7 @@ index-servers =
 
 [pypi]
 # No 'repository' key required here, only for pypitest
+# Make sure you have the right password (if you see 403 error, check passwd manager again :-) )
 username=xxx
 password=xxx
 
@@ -151,7 +152,7 @@ echo -e "RELEASE_VERSION: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR\nGITLINT_T
 # Create virtualenv to test the release
 mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
 virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
-vvirtualenv -p /usr/bin/python3.5 .venv35 && source .venv35/bin/activate
+virtualenv -p /usr/bin/python3.5 .venv35 && source .venv35/bin/activate
 
 
 # Install
