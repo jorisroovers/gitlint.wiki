@@ -1,6 +1,9 @@
 ```sh
-# No quotes neccessary on windows
+# No quotes for echo on windows
 echo WIP: test | gitlint
+echo WIP: test | gitlint --ignore T2
+echo WIP: test | gitlint -c general.ignore=B6,T5 
+echo WIP: test | gitlint --ignore-stdin --debug
 
 # Doesn't seem to print correctly
 echo WIP: tëst | gitlint
@@ -16,6 +19,11 @@ echo foo > foo.txt
 git add foo.txt
 git status
 echo foobar | gitlint --debug --staged
+
+# 
+gitlint generate-config
+
+
 ```
 
 
