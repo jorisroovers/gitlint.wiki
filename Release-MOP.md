@@ -255,7 +255,8 @@ Full Release details in CHANGELOG.md.
 
 # Tag git commit
 ```bash
-git tag v0.1.0
+export GITLINT_VERSION_TAG=v`python3 -c "import gitlint; print(gitlint.__version__)"`; echo $GITLINT_VERSION_TAG
+git tag $GITLINT_VERSION_TAG
 git tag --list
 git push --tags
 ```
