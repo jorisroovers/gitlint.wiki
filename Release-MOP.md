@@ -106,6 +106,9 @@ gitlint
 # 1: T5 Title contains the word 'WIP' (case-insensitive): "WIP: föo"
 # 3: B6 Body message is missing
 
+gitlint --debug
+# Check version at the top, python version
+
 echo "WIP: föo2" | gitlint
 # Expected:
 # 1: T5 Title contains the word 'WIP' (case-insensitive): "WIP: föo2"
@@ -171,6 +174,9 @@ gitlint
 # 1: T5 Title contains the word 'WIP' (case-insensitive): "WIP: föo"
 # 3: B6 Body message is missing
 
+gitlint --debug
+# Check version at the top, python version
+
 echo "WIP: föo2" | gitlint
 # Expected:
 # 1: T5 Title contains the word 'WIP' (case-insensitive): "WIP: föo2"
@@ -196,7 +202,7 @@ deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```sh
 # NOTE: These docker images perform a 'pip install', so its assumed that 
 # the version passed via `GITLINT_VERSION` is available for installation on pypi.
-export GITLINT_VERSION="0.13.0"; echo $GITLINT_VERSION
+export GITLINT_VERSION=`python3 -c "import gitlint; print(gitlint.__version__)"`; echo $GITLINT_VERSION
 docker rm jorisroovers/gitlint:$GITLINT_VERSION # remove any previous builds
 docker build --build-arg GITLINT_VERSION=$GITLINT_VERSION -t jorisroovers/gitlint:$GITLINT_VERSION .
 docker build --build-arg GITLINT_VERSION=$GITLINT_VERSION -t jorisroovers/gitlint:latest .
