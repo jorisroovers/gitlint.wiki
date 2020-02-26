@@ -2,6 +2,9 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # 0.14.0 (Future) #
 - [ ] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
+- [ ] #123
+- gitlint GH action
+- userdefined configuration rules
 - [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 - [ ] Debug: 
