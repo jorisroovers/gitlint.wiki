@@ -2,7 +2,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # 0.14.0 (Future) #
 - [ ] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
-- [ ] #123
+- [ ] #126: Ignore Line rule 
+- [ ] #113: Allow multiple instances of the same rule
 - gitlint GH action
 - userdefined configuration rules
 - [ ] Consider using MyPy type checking
@@ -13,8 +14,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Unit Tests: add equality tests for `LintConfig`
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
-# 0.13.0 (Future) #
-- [ ] Release it!
+# 0.13.0 (2020-02-25) #
+- [x] Release it!
 - [x] Revert commits #99
 - [x] Python 3.8 support
 - [x] Determine git branches: #108
