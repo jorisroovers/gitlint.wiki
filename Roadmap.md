@@ -13,7 +13,6 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Debug: 
    - [ ] log all git commands
    - [ ] log gitlint.util.DEFAULT_ENCODING
-- [ ] Unit Tests: better test output to easily rerun test, i.e. print `gitlint/tests/cli/test_cli.py::CLITests::test_lint_staged_stdin` to easily rerun that test
 - [ ] Unit Tests: add equality tests for `LintConfig`
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
