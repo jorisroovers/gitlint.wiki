@@ -1,7 +1,7 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
 # 0.14.0 (Future) #
-- [ ] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
+- [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [ ] #126: Ignore Line rule 
 - [ ] #113: Allow multiple instances of the same rule
 - [ ] #138: Min-title-length rule
@@ -15,6 +15,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
    - [x] log gitlint.util.DEFAULT_ENCODING
 - [x] Add `is_py2` utility method/variable for checking python2 to `gitlint.utils` and use it everywhere where we perform the check
 - [ ] Unit Tests: add equality tests for `LintConfig`
+- [ ] Unit Tests: fix running on Windows
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
 # 0.13.0 (2020-02-25) #
