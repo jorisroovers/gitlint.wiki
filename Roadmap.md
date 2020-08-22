@@ -13,7 +13,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Debug: 
    - [x] log all git commands
    - [x] log gitlint.util.DEFAULT_ENCODING
-- [ ] Add `is_py2` utility method/variable for checking python2 to `gitlint.utils` and use it everywhere where we perform the check
+- [x] Add `is_py2` utility method/variable for checking python2 to `gitlint.utils` and use it everywhere where we perform the check
 - [ ] Unit Tests: add equality tests for `LintConfig`
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
