@@ -5,6 +5,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] #126: Ignore Line rule 
 - [ ] #113: Allow multiple instances of the same rule
 - [ ] #138: Min-title-length rule
+- [ ] Example of using LOG in debug, maybe give rules a log method by default?
 - [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
 - [ ] gitlint GH action
 - [ ] userdefined configuration rules
