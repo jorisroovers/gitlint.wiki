@@ -8,6 +8,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Example of using LOG in user-defined rules, maybe give rules a `self.log` method by default (implemented in `gitlint.rules.Rule`)
 - [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
 - [ ] gitlint GH action
+- [ ] assertRaisesRegex not working as expected, look into it!
 - [ ] userdefined configuration rules
 - [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
