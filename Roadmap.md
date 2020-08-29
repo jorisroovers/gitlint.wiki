@@ -12,6 +12,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] userdefined configuration rules
 - [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
+- [ ] Bump dependencies
 - [x] Debug: 
    - [x] log all git commands
    - [x] log gitlint.util.DEFAULT_ENCODING
