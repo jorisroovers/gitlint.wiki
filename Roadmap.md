@@ -68,19 +68,19 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - Logger that logs info when ```--debug``` is enabled **[DONE]**
 
 # 0.8.1
-- Python 3.6 support **[DONE]**
-- Specify the commit id of the commit to lint, e.g. ```--commits {revspec}```, also see https://github.com/jorisroovers/gitlint/issues/14 **[DONE]**
+- [x] Python 3.6 support
+- [x] Specify the commit id of the commit to lint, e.g. ```--commits {revspec}```, also see https://github.com/jorisroovers/gitlint/issues/14
 
 # 0.8.0
-- Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule) **[DONE]**
-[x] User defined rules **[DONE]**
-[x] Proper unicode support **[DONE]**
-[x] Important bugfixes **[DONE]**
-[x] Package build tests **[DONE]**
-[x] Pylint coverage on all python versions + part of testing in travis **[DONE]**
-[x] Print rules and their options as part of debug mode **[DONE]**
-[x] Dependency package bump to latest versions **[DONE]**
-[x] Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases. **[DONE]**
+- Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule)
+- [x] User defined rules
+- [x] Proper unicode support
+- [x] Important bugfixes
+- [x] Package build tests
+- [x] Pylint coverage on all python versions + part of testing in travis
+- [x] Print rules and their options as part of debug mode
+- [x] Dependency package bump to latest versions
+- [x] Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases.
 
 # 0.7.0
 - [x] Developer convenience:
@@ -111,15 +111,14 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # Future ideas
 
-- Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
-- Rules for different attributes of the the commit message: date, etc
-- Consider using https://docusaurus.io/en/
-- Documentation on how to integrate with Travis
-- Determine dev versions based on git-sha
-- Ignore revert commits (maybe)
-- Expected files based on yaml (that also check exit_code in test_cli)
-- Migrate to Azure pipelines?
-- Log extra output in tests (especially useful to log result.output in test_cli.py)
+- [x] Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
+- [x] Rules for different attributes of the the commit message: date, etc
+- [x] Consider using https://docusaurus.io/en/
+- [x] Documentation on how to integrate with Travis
+- [x] Determine dev versions based on git-sha
+- [x] Expected files based on yaml (that also check exit_code in test_cli)
+- [x] Migrate to Azure pipelines?
+- [x] Log extra output in tests (especially useful to log result.output in test_cli.py)
 
 - More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
@@ -129,17 +128,16 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
     - Config rules: rules that check values of ```git config``` commands
     - Author rules: Disallowed user names (empty, whitespace, nobody, etc)
     - Allowed branches: enforce things like git-flow
-- More rule options:
-    - title-must-not-contain-word: case sensitive match
-    - title-trailing-punctuation: define punctuation
-    - int options should have min and max allowed values (this can be especially useful for when we implement user defined rules)
-- Rule improvements:
+- [x] More rule options:
+    - [x] title-must-not-contain-word: case sensitive match
+    - [x] title-trailing-punctuation: define punctuation
+    - [x] int options should have min and max allowed values (this can be especially useful for when we implement user defined rules)
+- [x] Rule improvements:
     - body-changed-file-mention: list all files/directories that need to be mentioned as part of the violation
     - body-changed-file-mention: distinction between change file and directory in output
-- Git hooks:
+- [x] Git hooks:
     - appending to an existing hook (after user confirmation)
-    - refactor hook to pure python (useful for testing, better cross shell and platform support)
-- Reporting:
+- [x] Reporting:
     - ```--summary``` option: print out a summary at the end. Contains: number/type or errors
     - ```--count``` option: only print out the number of violations
     - ```--report```: html report
