@@ -83,30 +83,30 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 [x] Configuration normalization: Configuration "engine" needs a rewrite to properly deal with all use-cases. **[DONE]**
 
 # 0.7.0
-- Developer convenience:
-    - Integration tests **[DONE]**
+- [x] Developer convenience:
+    - [x] Integration tests
 - Bugfixes:
-  [x] Support for Attlassian SourceTree **[DONE]**
-  - Hook fix: remove -e option from read **[DONE]**
-  - Print commit message on abort (or allow to edit) **[DONE]**
-- Support for python 2.6 **[DONE]**
-- Ignore merge commits **[DONE]**
-- Documentation:
-   - link to asciinema demo of gitlint on gitlint github page **[DONE]**
-   - mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage) **[DONE]**
-   - gitlint generate-config on the Configuration documentation page **[DONE]**
+  - [x] Support for Attlassian SourceTree
+  - [x] Hook fix: remove -e option from read
+  - [x] Print commit message on abort (or allow to edit)
+- [x] Support for python 2.6
+- [x] Ignore merge commits
+- [x] Documentation:
+   - [x] link to asciinema demo of gitlint on gitlint github page
+   - [x] mention .gitlint config on the doc homepage and reference the Configuration page (that page is currently not referenced from the docs homepage)
+   - [x] gitlint generate-config on the Configuration documentation page
 
 
 # 0.6.0
-[x] color output for commit hook **[DONE]**
-- Work on a different git repo than the current directory: ```--target``` parameter. **[DONE]**
-  - Take the ```--target``` parameter into account for ```--install-hook``` and ```--uninstall-hook``` options
-  - Change the error message when the target directory is not a git repo depending on whether it's the current dir or not
-- Generate a .gitlint config file: ```--generate-config``` **[DONE]**
-- ```--config``` parameter should only accept files, currently also accepts directories **[DONE]**
-  - Update ASCII CINEMA with latest version **[DONE]**
-- Add line to docs indicating that docs only apply to latest version on pypi **[DONE]**
-- Add python 2.7-3.4,3.5 badge on github page **[DONE]**
+- [x] color output for commit hook **[DONE]**
+- [x] Work on a different git repo than the current directory: ```--target``` parameter
+  - [x] Take the ```--target``` parameter into account for ```--install-hook``` and ```--uninstall-hook``` options
+  - [x] Change the error message when the target directory is not a git repo depending on whether it's the current dir or not
+- [x] Generate a .gitlint config file: ```--generate-config```
+- [x] ```--config``` parameter should only accept files, currently also accepts directories
+  - Update ASCII CINEMA with latest version
+- [x] Add line to docs indicating that docs only apply to latest version on pypi
+- [x] Add python 2.7-3.4,3.5 badge on github page
 
 
 # Future ideas
