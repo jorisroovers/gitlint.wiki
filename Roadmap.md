@@ -5,6 +5,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] #126: Ignore Line rule 
 - [ ] #113: Allow multiple instances of the same rule
 - [ ] #138: Min-title-length rule
+- [ ] #130: body-match-regex
 - [x] Example of using LOG in user-defined rules, maybe give rules a LOG property by default (implemented in `gitlint.rules.Rule`)
 - [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
 - [ ] gitlint GH action
@@ -13,8 +14,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 - [ ] Bump dependencies
-- [ ] **Bugfix**: StrOption that is None for Regex
-- [ ] RegexOption
+- [x] **Bugfix**: StrOption that is None for Regex
+- [x] RegexOption
 - [x] Debug: 
    - [x] log all git commands
    - [x] log gitlint.util.DEFAULT_ENCODING
@@ -66,15 +67,15 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] In https://github.com/jorisroovers/gitlint/blob/master/gitlint/git.py, we need to create a GitCommand context handler that can uniformly deal with exception handling for all git command execution
 
 # 0.8.2 Release #
-- [x] Unit and integration tests for ```--commits``` **[DONE]**
-- [x] Logger that logs info when ```--debug``` is enabled **[DONE]**
+- [x] Unit and integration tests for ```--commits```
+- [x] Logger that logs info when ```--debug``` is enabled
 
 # 0.8.1
 - [x] Python 3.6 support
 - [x] Specify the commit id of the commit to lint, e.g. ```--commits {revspec}```, also see https://github.com/jorisroovers/gitlint/issues/14
 
 # 0.8.0
-- Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule)
+- [x] Refactor/rethink rule class hierarchy (also take into account new classes: MetaRule, UserDefinedRule)
 - [x] User defined rules
 - [x] Proper unicode support
 - [x] Important bugfixes
@@ -100,7 +101,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 
 # 0.6.0
-- [x] color output for commit hook **[DONE]**
+- [x] color output for commit hook
 - [x] Work on a different git repo than the current directory: ```--target``` parameter
   - [x] Take the ```--target``` parameter into account for ```--install-hook``` and ```--uninstall-hook``` options
   - [x] Change the error message when the target directory is not a git repo depending on whether it's the current dir or not
@@ -110,19 +111,18 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] Add line to docs indicating that docs only apply to latest version on pypi
 - [x] Add python 2.7-3.4,3.5 badge on github page
 
-
 # Future ideas
 
-- [x] Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
-- [x] Rules for different attributes of the the commit message: date, etc
-- [x] Consider using https://docusaurus.io/en/
-- [x] Documentation on how to integrate with Travis
-- [x] Determine dev versions based on git-sha
-- [x] Expected files based on yaml (that also check exit_code in test_cli)
-- [x] Migrate to Azure pipelines?
-- [x] Log extra output in tests (especially useful to log result.output in test_cli.py)
+- [ ] Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
+- [ ] Rules for different attributes of the the commit message: date, etc
+- [ ] Consider using https://docusaurus.io/en/
+- [ ] Documentation on how to integrate with Travis
+- [ ] Determine dev versions based on git-sha
+- [ ] Expected files based on yaml (that also check exit_code in test_cli)
+- [ ] Migrate to Azure pipelines?
+- [ ] Log extra output in tests (especially useful to log result.output in test_cli.py)
 
-- [x] More rules: 
+- [ ] More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
@@ -130,26 +130,26 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
     - Config rules: rules that check values of ```git config``` commands
     - Author rules: Disallowed user names (empty, whitespace, nobody, etc)
     - Allowed branches: enforce things like git-flow
-- [x] More rule options:
+- [ ] More rule options:
     - [x] title-must-not-contain-word: case sensitive match
     - [x] title-trailing-punctuation: define punctuation
     - [x] int options should have min and max allowed values (this can be especially useful for when we implement user defined rules)
-- [x] Rule improvements:
+- [ ] Rule improvements:
     - body-changed-file-mention: list all files/directories that need to be mentioned as part of the violation
     - body-changed-file-mention: distinction between change file and directory in output
-- [x] Git hooks:
-    - appending to an existing hook (after user confirmation)
-- [x] Reporting:
-    - [x] `--summary` option: print out a summary at the end. Contains: number/type or errors
-    - [x] `--count` option: only print out the number of violations
-    - [x] `--report`: html report
-    - [x] INFO report: After linting, gitlint optionally prints some stats (e.g.: This is Joris' 10th commit, totalling 300 lines of change).
+- [ ] Git hooks:
+    - [ ] appending to an existing hook (after user confirmation)
+- [ ] Reporting:
+    - [ ] `--summary` option: print out a summary at the end. Contains: number/type or errors
+    - [ ] `--count` option: only print out the number of violations
+    - [ ] `--report`: html report
+    - [ ] INFO report: After linting, gitlint optionally prints some stats (e.g.: This is Joris' 10th commit, totalling 300 lines of change).
      -> this can be implemented using a ```ReportingRule```.
-- [x] Configuration
-   - Support ```gitlint-config``` in git commit messages to set any config
+- [ ] Configuration
+   - Support `gitlint-config` in git commit messages to set any config
    - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
-- [x] Misc:
+- [ ] Misc:
     - Extra verbose mode (vvvv): add links to rule violations with more details
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
     - reimplement commit-msg hook in gitlint instead of doing the logic in bash (advantages: more easily unit test, more cross platform and cross shell, easier to use more complex logic in python).
-- [x] Autocorrect messages
+- [ ] Autocorrect messages
