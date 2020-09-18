@@ -5,13 +5,12 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [x] #126: Ignore Line rule 
 - [ ] #113: Allow multiple instances of the same rule
 - [ ] #138: Min-title-length rule
-- [ ] #130: body-match-regex
+- [x] #130: body-match-regex
 - [x] Example of using LOG in user-defined rules, maybe give rules a LOG property by default (implemented in `gitlint.rules.Rule`)
 - [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
 - [ ] gitlint GH action
 - [x] assertRaisesRegex not working as expected, look into it!
 - [x] userdefined configuration rules
-- [ ] Consider using MyPy type checking
 - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 - [ ] Bump dependencies
 - [x] **Bugfix**: StrOption that is None for Regex
@@ -113,6 +112,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 
 # Future ideas
 
+- [ ] Consider using MyPy type checking
 - [ ] Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
 - [ ] Rules for different attributes of the the commit message: date, etc
 - [ ] Consider using https://docusaurus.io/en/
