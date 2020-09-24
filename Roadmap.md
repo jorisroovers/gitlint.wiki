@@ -6,7 +6,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] New Rule: ConfigRule: ```git config``` commands
   - This can just be implemented as a commit rule that just runs a `_git` command to pull the value and then compare it to a given regex. By using named rules, users can implement multiple of such rules. 
 
-# 0.14.0 (Future) #
+# 0.14.0 (In Progress) #
 - [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [x] #126: Ignore Line rule 
 - [ ] #113: Allow multiple instances of the same rule
