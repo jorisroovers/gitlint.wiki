@@ -1,5 +1,11 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
+# 0.15.0 (Future) #
+- [ ] User-defined `OutputFormatter` classes to allow users to specify the format of the output. Would allow us to easily implement #45 and #53.
+  - `OutputFormatter` classes would just be found in the `--extra-path`
+- [ ] New Rule: ConfigRule: ```git config``` commands
+  - This can just be implemented as a commit rule that just runs a `_git` command to pull the value and then compare it to a given regex. By using named rules, users can implement multiple of such rules. 
+
 # 0.14.0 (Future) #
 - [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [x] #126: Ignore Line rule 
@@ -127,7 +133,6 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
     - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
-    - Config rules: rules that check values of ```git config``` commands
     - Author rules: Disallowed user names (empty, whitespace, nobody, etc)
     - Allowed branches: enforce things like git-flow
 - [ ] More rule options:
