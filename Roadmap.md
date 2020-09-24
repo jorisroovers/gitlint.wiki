@@ -3,8 +3,9 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 # 0.15.0 (Future) #
 - [ ] User-defined `OutputFormatter` classes to allow users to specify the format of the output. Would allow us to easily implement #45 and #53.
   - `OutputFormatter` classes would just be found in the `--extra-path`
+- [ ] `GitContext.config(name, default=None, use_cache=True)` method for easy access to git config (that is also cached). Optionally also provide a mechanism for easy fallback. E.g. `default` can be a string and/or a lambda that implements more complex logic like returning from environment config.
 - [ ] New Rule: ConfigRule: ```git config``` commands
-  - This can just be implemented as a commit rule that just runs a `_git` command to pull the value and then compare it to a given regex. By using named rules, users can implement multiple of such rules. 
+  - This can just be implemented as a commit rule that just runs a `_git` command (or `GitContext.config` - see above) to pull the value and then compare it to a given regex. By using named rules, users can implement multiple of such rules.  
 
 # 0.14.0 (In Progress) #
 - [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
