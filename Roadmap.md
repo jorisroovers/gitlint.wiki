@@ -1,6 +1,7 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
 # 0.15.0 (Future) #
+- [ ] Don't have both `requirements.txt` and dependencies in `setup.py`, deduplicate
 - [ ] User-defined `OutputFormatter` classes to allow users to specify the format of the output. Would allow us to easily implement #45 and #53.
   - `OutputFormatter` classes would just be found in the `--extra-path`
 - [ ] `GitContext.config(name, default=None, use_cache=True)` method for easy access to git config (that is also cached). Optionally also provide a mechanism for easy fallback. E.g. `default` can be a string and/or a lambda that implements more complex logic like returning from environment config.
