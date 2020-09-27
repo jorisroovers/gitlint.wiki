@@ -11,7 +11,7 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 # 0.14.0 (In Progress) #
 - [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [x] #126: Ignore Line rule 
-- [ ] #113: Allow multiple instances of the same rule
+- [x] #113: Allow multiple instances of the same rule
 - [ ] #138: Min-title-length rule
 - [x] #130: body-match-regex
 - [x] Example of using LOG in user-defined rules, maybe give rules a LOG property by default (implemented in `gitlint.rules.Rule`)
@@ -19,7 +19,6 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] gitlint GH action
 - [x] assertRaisesRegex not working as expected, look into it!
 - [x] userdefined configuration rules
-- [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 - [ ] Bump dependencies
 - [x] **Bugfix**: StrOption that is None for Regex
 - [x] RegexOption
@@ -134,9 +133,10 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
       This can be useful as a reminder if developers often submit code without updating the documentation or tests.
-    - max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
-    - Author rules: Disallowed user names (empty, whitespace, nobody, etc)
+    - [ ] max-lines-change: Maximum lines of change in a single commit (-1 = unlimited)
+    - [ ] Author rules: Disallowed user names (empty, whitespace, nobody, etc)
     - Allowed branches: enforce things like git-flow
+    - [ ] Consider adding the BranchNamingConventions example as a built-in or contrib rule
 - [ ] More rule options:
     - [x] title-must-not-contain-word: case sensitive match
     - [x] title-trailing-punctuation: define punctuation
