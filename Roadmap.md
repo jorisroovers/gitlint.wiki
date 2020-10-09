@@ -1,12 +1,17 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
-# 0.15.0 (Future) #
+# 0.16.0 (Future) #
 - [ ] Don't have both `requirements.txt` and dependencies in `setup.py`, deduplicate
 - [ ] User-defined `OutputFormatter` classes to allow users to specify the format of the output. Would allow us to easily implement #45 and #53.
   - `OutputFormatter` classes would just be found in the `--extra-path`
 - [ ] `GitContext.config(name, default=None, use_cache=True)` method for easy access to git config (that is also cached). Optionally also provide a mechanism for easy fallback. E.g. `default` can be a string and/or a lambda that implements more complex logic like returning from environment config.
 - [ ] New Rule: ConfigRule: ```git config``` commands
-  - This can just be implemented as a commit rule that just runs a `_git` command (or `GitContext.config` - see above) to pull the value and then compare it to a given regex. By using named rules, users can implement multiple of such rules.  
+  - This can just be implemented as a commit rule that just runs a `_git` command (or `GitContext.config` - see above) to pull the value and then compare it to a given regex. By using named rules, users can implement multiple of such rules.
+- [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
+- [ ] gitlint GH action
+
+# 0.14.0 (Future) #
+- [ ] Drop support for python 3.5 and 2.7
 
 # 0.14.0 (In Progress) #
 - [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
@@ -15,8 +20,6 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] #138: Min-title-length rule
 - [x] #130: body-match-regex
 - [x] Example of using LOG in user-defined rules, maybe give rules a LOG property by default (implemented in `gitlint.rules.Rule`)
-- [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
-- [ ] gitlint GH action
 - [x] assertRaisesRegex not working as expected, look into it!
 - [x] userdefined configuration rules
 - [ ] Bump dependencies
