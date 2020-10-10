@@ -9,6 +9,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
   - This can just be implemented as a commit rule that just runs a `_git` command (or `GitContext.config` - see above) to pull the value and then compare it to a given regex. By using named rules, users can implement multiple of such rules.
 - [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
 - [ ] gitlint GH action
+- [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
+
 
 # 0.14.0 (Future) #
 - [ ] Drop support for python 3.5 and 2.7
@@ -29,9 +31,11 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
    - [x] log all git commands
    - [x] log gitlint.util.DEFAULT_ENCODING
 - [x] Add `is_py2` utility method/variable for checking python2 to `gitlint.utils` and use it everywhere where we perform the check
-- [ ] Unit Tests: add equality tests for `LintConfig`
+- [x] Unit Tests: add equality tests for `LintConfig`
 - [ ] Unit Tests: fix running on Windows
-- [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
+- [ ] Windows: fallback on using UTF-8 in case of unicode decoding exception
+- [ ] Commit Hook: Fixes for default scenario
+- [ ] Enable parameters via envvars (e.g. debug: `GITLINT_DEBUG`)
 
 # 0.13.0 (2020-02-25) #
 - [x] Release it!
