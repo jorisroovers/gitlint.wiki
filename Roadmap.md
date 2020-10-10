@@ -12,7 +12,8 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 
 
-# 0.14.0 (Future) #
+# 0.15.0 (Future) #
+This release will not bring new features, just drop support for older python versions
 - [ ] Drop support for python 3.5 and 2.7
 
 # 0.14.0 (In Progress) #
