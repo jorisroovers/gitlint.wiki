@@ -35,8 +35,8 @@ This release will not bring new features, just drop support for older python ver
 - [x] Unit Tests: add equality tests for `LintConfig`
 - [ ] Unit Tests: fix running on Windows
 - [ ] Windows: fallback on using UTF-8 in case of unicode decoding exception
-- [ ] Commit Hook: Fixes for default scenario
-- [ ] Enable parameters via envvars (e.g. debug: `GITLINT_DEBUG`)
+- [x] Commit Hook: Fixes for default scenario
+- [x] Enable parameters via envvars (e.g. debug: `GITLINT_DEBUG`)
 
 # 0.13.0 (2020-02-25) #
 - [x] Release it!
