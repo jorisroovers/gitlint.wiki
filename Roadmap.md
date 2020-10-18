@@ -27,7 +27,6 @@ This release will not bring new features, just drop support for older python ver
 - [x] Example of using LOG in user-defined rules, maybe give rules a LOG property by default (implemented in `gitlint.rules.Rule`)
 - [x] assertRaisesRegex not working as expected, look into it!
 - [x] userdefined configuration rules
-- [ ] Bump dependencies
 - [x] **Bugfix**: StrOption that is None for Regex
 - [x] RegexOption
 - [x] Debug: 
