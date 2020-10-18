@@ -10,17 +10,19 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Respect git config `core.editor` for commit msg editing instead of only falling back to `vim` if `$EDITOR` isn't set
 - [ ] gitlint GH action
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
-
+- [ ] Unit Tests: fix running on Windows (try again :-) )
 
 # 0.15.0 (Future) #
 This release will not bring new features, just drop support for older python versions
 - [ ] Drop support for python 3.5 and 2.7
+- [ ] Update dependencies to latest
 
 # 0.14.0 (In Progress) #
+- [ ] Release it!
 - [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [x] #126: Ignore Line rule 
 - [x] #113: Allow multiple instances of the same rule
-- [ ] #138: Min-title-length rule
+- [x] #138: Min-title-length rule
 - [x] #130: body-match-regex
 - [x] Example of using LOG in user-defined rules, maybe give rules a LOG property by default (implemented in `gitlint.rules.Rule`)
 - [x] assertRaisesRegex not working as expected, look into it!
@@ -33,8 +35,7 @@ This release will not bring new features, just drop support for older python ver
    - [x] log gitlint.util.DEFAULT_ENCODING
 - [x] Add `is_py2` utility method/variable for checking python2 to `gitlint.utils` and use it everywhere where we perform the check
 - [x] Unit Tests: add equality tests for `LintConfig`
-- [ ] Unit Tests: fix running on Windows
-- [ ] Windows: fallback on using UTF-8 in case of unicode decoding exception
+- [x] Windows: fallback on using UTF-8 in case of unicode decoding exception
 - [x] Commit Hook: Fixes for default scenario
 - [x] Enable parameters via envvars (e.g. debug: `GITLINT_DEBUG`)
 
