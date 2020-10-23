@@ -1,3 +1,6 @@
+# Machine prep
+If you're on a cloud instance, make sure you have the latest code and are on the `main` branch.
+
 # General
 ```sh
 # No quotes for echo on windows
