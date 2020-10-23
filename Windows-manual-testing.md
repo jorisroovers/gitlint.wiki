@@ -1,3 +1,4 @@
+# Generla
 ```sh
 # No quotes for echo on windows
 echo WIP: test | gitlint
@@ -43,7 +44,7 @@ gitlint install-hook
 git commit --amend
 ```
 
-
+**Now do it all again in git bash :-)**
 
 
 
