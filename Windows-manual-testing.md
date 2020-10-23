@@ -1,4 +1,4 @@
-# Generla
+# General
 ```sh
 # No quotes for echo on windows
 echo WIP: test | gitlint
@@ -44,7 +44,7 @@ gitlint install-hook
 git commit --amend
 ```
 
-**Now do it all again in git bash :-)**
-
+# Git-bash 
+Repeat all above steps, but set `export GITLINT_IGNORE_STDIN=1` to work around #91
 
 
