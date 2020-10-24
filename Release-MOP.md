@@ -117,7 +117,9 @@ echo "WIP: föo2" | gitlint
 echo "föo3" | gitlint -c title-max-length.line-length=2
 # Expected:
 # 1: T1 Title exceeds max length (4>2): "föo3"
+# 1: T8 Title is too short (4<5): "föo3"
 # 3: B6 Body message is missing
+
 
 gitlint install-hook
 git commit --allow-empty -m "WIP: föo4"
@@ -185,6 +187,7 @@ echo "WIP: föo2" | gitlint
 echo "föo3" | gitlint -c title-max-length.line-length=2
 # Expected:
 # 1: T1 Title exceeds max length (4>2): "föo3"
+# 1: T8 Title is too short (4<5): "föo3"
 # 3: B6 Body message is missing
 
 gitlint install-hook
