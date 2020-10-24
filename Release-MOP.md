@@ -86,8 +86,8 @@ echo -e "RELEASE_VERSION: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR\nGITLINT_T
 # Create virtualenv to test the release
 mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
 virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
-# Python 3.5:
-virtualenv -p /usr/bin/python3.5 .venv35 && source .venv35/bin/activate
+# Python 3.8:
+virtualenv -p /usr/bin/python3.8 .venv38 && source .venv38/bin/activate
 
 
 # Install (make sure the virtualenv of the new release is active)
