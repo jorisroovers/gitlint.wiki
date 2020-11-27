@@ -159,7 +159,7 @@ deactivate # deactivate current virtualenv
 # Create virtualenv to test the release
 mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
 virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
-virtualenv -p /usr/bin/python3.5 .venv35 && source .venv35/bin/activate
+virtualenv -p /usr/bin/python3.8 .venv38 && source .venv38/bin/activate
 
 
 # Install
