@@ -1,6 +1,6 @@
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
-# 0.16.0 (Future) #
+# 0.16.0 (In-Progress) #
 - [ ] Add `--commit` flag: #141
 - [ ] Don't have both `requirements.txt` and dependencies in `setup.py`, deduplicate
 - [ ] User-defined `OutputFormatter` classes to allow users to specify the format of the output. Would allow us to easily implement #45 and #53.
@@ -13,13 +13,13 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Attempt to fix coveralls.io integration with Github Actions (see https://github.com/jorisroovers/gitlint/blob/master/.github/workflows/checks.yml#L51-L60)
 - [ ] Unit Tests: fix running on Windows (try again :-) )
 
-# 0.15.0 (Future) #
+# 0.15.0 (2020-11-27) #
 This release will not bring new features, just drop support for older python versions
-- [ ] Drop support for python 3.5 and 2.7
-- [ ] Update dependencies to latest
+- [x] Drop support for python 3.5 and 2.7
+- [x] Update dependencies to latest
 
-# 0.14.0 (In Progress) #
-- [ ] Release it!
+# 0.14.0 (2020-10-24) #
+- [x] Release it!
 - [x] Re-implement the git commit message hook in Python. Solves #94, makes for easier testing, supporting different shells and just better in general
 - [x] #126: Ignore Line rule 
 - [x] #113: Allow multiple instances of the same rule
