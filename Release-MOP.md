@@ -1,4 +1,5 @@
-**Start by quickly reviewing this page so that you are aware of all steps.**
+**Start by quickly reviewing this page so that you are aware of all steps. This whole process takes about an hour.**
+
 
 # Prepare the code for release
 
