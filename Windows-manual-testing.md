@@ -1,5 +1,11 @@
 # Machine prep
 If you're on a cloud instance, make sure you have the latest code and are on the `main` branch.
+```sh
+git pull
+git checkout main
+pip install -r requirements.txt
+pip install -r test-requirements.txt
+```
 
 # General
 ```sh
