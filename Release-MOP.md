@@ -30,8 +30,7 @@ password=xxx
 # Final round of pre-release testing
 ## Code Tests
 
-1. Run tests on mac since these don't run properly in Travis. 
-   On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
+1. On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
    ```
    deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && python setup.py develop && pip install -r test-requirements.txt && pip install -r doc-requirements.txt
    ```
