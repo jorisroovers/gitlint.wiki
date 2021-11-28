@@ -94,7 +94,7 @@ Check if package is properly uploaded and documentation looks good at:
 - https://test.pypi.org/project/gitlint-core
 - https://test.pypi.org/project/gitlint
 
-# Test installation of test package
+## Test installation of test package
 ```sh
 # SSH into Vagrant VM
 vagrant up && vagrant ssh
@@ -281,7 +281,8 @@ docker run -v $(pwd):/repo jorisroovers/gitlint --debug
 mkdocs gh-deploy
 ```
 
-# Commit and push release commit to github
+
+## Commit and push release commit to github
 Template commit message:
 ```
 0.1.0 release
@@ -293,7 +294,7 @@ Full Release details in CHANGELOG.md.
 
 **WAIT FOR [CI](https://github.com/jorisroovers/gitlint/actions) TO FINISH TESTING**
 
-# Tag git commit
+## Tag git commit
 ```bash
 export GITLINT_VERSION_TAG=v`python3 -c "import gitlint; print(gitlint.__version__)"`; echo $GITLINT_VERSION_TAG
 git tag $GITLINT_VERSION_TAG
@@ -301,12 +302,14 @@ git tag --list
 git push --tags
 ```
 
-# Create a new release on git
+## Create a new release on github
 Go to the [releases page](https://github.com/jorisroovers/gitlint/releases) and create a new release. Copy in changes from the [raw CHANGELOG.md](https://raw.githubusercontent.com/jorisroovers/gitlint/main/CHANGELOG.md)
 
-# Bump version to dev
-1. Bump the version number in ```gitlint/__init__.py```
-```bash
+# Post Release Steps
+## Bump version to dev
+
+Bump the version number in `gitlint/__init__.py`
+```sh
 # From host system
 export NEW_VERSION="0.9.0dev"
 echo "__version__ = \"$NEW_VERSION\"" > gitlint/__init__.py && cat gitlint/__init__.py
@@ -317,5 +320,5 @@ git show
 git push
 ```
 
-# Make sure to shutdown any AWS Windows testing VMs
+## Make sure to shutdown any AWS Windows testing VMs
 
