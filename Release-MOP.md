@@ -110,11 +110,9 @@ mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
 # Python 3.8:
 virtualenv -p /usr/bin/python3.8 .venv38 && source .venv38/bin/activate
 
-
 # Install (make sure the virtualenv of the new release is active)
 gitlint # should not work
-push $GITLINT_DIR && pip install -r requirements.txt && popd # You can't always install dependencies from testpypi. Just make sure the setup.py file contains the same dependencies as requirements.txt
-pip install -i https://test.pypi.org/simple/ gitlint
+pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple gitlint
 
 # Do some basic manual testing
 cd $GITLINT_TEST_DIR
