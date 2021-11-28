@@ -152,9 +152,10 @@ pushd $GITLINT_DIR && ./run_tests.sh -i && popd
 deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
-# Release on pypi
+# Production release
+# # Release on pypi
 
-## gitlint-core
+### gitlint-core
 ```sh
 # remove any previous builds
 ./run_tests.sh --clean
@@ -165,7 +166,7 @@ python setup.py sdist bdist_wheel
 twine upload dist/*
 ```
 
-## gitlint
+### gitlint
 ```sh
 # Make sure you're at the top-level gitlint directory
 cd ..
@@ -181,8 +182,8 @@ Check packages at:
 - https://pypi.python.org/pypi/gitlint-core/
 - https://pypi.python.org/pypi/gitlint/
 
-# Test installation of released package
-```bash
+## Test installation of released package
+```sh
 # SSH into Vagrant VM
 vagrant up && vagrant ssh
 
@@ -195,7 +196,6 @@ deactivate # deactivate current virtualenv
 # Create virtualenv to test the release
 mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
 virtualenv -p /usr/bin/python3.8 .venv38 && source .venv38/bin/activate
-
 
 # Install
 gitlint # should not work
@@ -238,7 +238,7 @@ pushd $GITLINT_DIR && ./run_tests.sh -i && popd
 deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
-# Publish Docker Image
+## Publish Docker Image
 ```sh
 # NOTE: These docker images perform a 'pip install', so its assumed that 
 # the version passed via `GITLINT_VERSION` is available for installation on pypi.
@@ -276,11 +276,10 @@ docker run -v $(pwd):/repo jorisroovers/gitlint --version
 docker run -v $(pwd):/repo jorisroovers/gitlint --debug
 ```
 
-# Push new docs
+## Push new docs
 ```
 mkdocs gh-deploy
 ```
-
 
 ## Commit and push release commit to github
 Template commit message:
@@ -322,3 +321,6 @@ git push
 
 ## Make sure to shutdown any AWS Windows testing VMs
 
+## Ask harens in associated Release Plan issue to push builds for homebrew and macports
+
+## Create Release Plan issue and milestone for next release on github
