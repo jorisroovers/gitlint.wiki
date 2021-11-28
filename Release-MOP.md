@@ -153,16 +153,33 @@ deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```
 
 # Release on pypi
-```bash
+
+## gitlint-core
+```sh
 # remove any previous builds
 ./run_tests.sh --clean
-# Do a rebuild (core)
+# Do a rebuild
+cd gitlint-core
 python setup.py sdist bdist_wheel
 # Upload to pypitest 
 twine upload dist/*
 ```
 
-Check package at https://pypi.python.org/pypi/gitlint/
+## gitlint
+```sh
+# Make sure you're at the top-level gitlint directory
+cd ..
+# remove any previous builds
+./run_tests.sh --clean
+# Do a rebuild
+python setup.py sdist bdist_wheel
+# Upload to pypitest 
+twine upload dist/*
+```
+
+Check packages at:
+- https://pypi.python.org/pypi/gitlint-core/
+- https://pypi.python.org/pypi/gitlint/
 
 # Test installation of released package
 ```bash
