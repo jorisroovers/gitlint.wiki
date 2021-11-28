@@ -57,14 +57,31 @@ password=xxx
     ```
 2. Check whether the builds work
     ```bash
+    # gitlint-core
     pushd gitlint-core && python setup.py sdist bdist_wheel && popd
+    # gitlint
     python setup.py sdist bdist_wheel
     ```
 3. Now extract the source distributions in `dist/` and `gitlint-core/dist/` and check whether they contains all files
 
 # Test upload to test.pypi.org 
 Decent info on how to upload to pypitest https://packaging.python.org/guides/using-testpypi/
-```bash
+
+## gitlint-core
+```sh
+# remove any previous builds
+./run_tests.sh --clean
+# Do a rebuild
+cd gitlint-core
+python setup.py sdist bdist_wheel
+# Upload to pypitest 
+twine upload -r pypitest dist/*
+```
+
+## gitlint
+```
+# Make sure you're at the top-level gitlint directory
+cd ..
 # remove any previous builds
 ./run_tests.sh --clean
 # Do a rebuild
@@ -73,7 +90,9 @@ python setup.py sdist bdist_wheel
 twine upload -r pypitest dist/*
 ```
 
-Check if package is properly uploaded and documentation looks good at: https://test.pypi.org/project/gitlint/
+Check if package is properly uploaded and documentation looks good at: 
+- https://test.pypi.org/project/gitlint-core
+- https://test.pypi.org/project/gitlint
 
 # Test installation of test package
 ```bash
