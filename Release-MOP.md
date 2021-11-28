@@ -33,30 +33,30 @@ password=xxx
 ## Code Tests
 
 1. On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
-   ```
+   ```sh
    deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && pip install -e "gitlint-core[trusted-deps]" . && pip install -r test-requirements.txt && pip install -r doc-requirements.txt
    ```
 2. Run tests
 
-    ```bash
-     ./run_tests.sh -a
+    ```sh 
+    ./run_tests.sh -a
      # in vagrant
     ./run_tests.sh -a --all-env
     ```
 ## Doc tests
 1. Check if docs build  
 
-    ```bash  
+    ```sh  
     mkdocs build
     ```  
 
 ## Manual Build tests
 1. remove any previous builds
-    ```bash
+    ```sh
     ./run_tests.sh --clean
     ```
 2. Check whether the builds work
-    ```bash
+    ```sh
     # gitlint-core
     pushd gitlint-core && python setup.py sdist bdist_wheel && popd
     # gitlint
@@ -79,7 +79,7 @@ twine upload -r pypitest dist/*
 ```
 
 ## gitlint
-```
+```sh
 # Make sure you're at the top-level gitlint directory
 cd ..
 # remove any previous builds
@@ -95,7 +95,7 @@ Check if package is properly uploaded and documentation looks good at:
 - https://test.pypi.org/project/gitlint
 
 # Test installation of test package
-```bash
+```sh
 # SSH into Vagrant VM
 vagrant up && vagrant ssh
 
