@@ -107,14 +107,13 @@ deactivate # deactivate current virtualenv
 
 # Create virtualenv to test the release
 mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
-virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
 # Python 3.8:
 virtualenv -p /usr/bin/python3.8 .venv38 && source .venv38/bin/activate
 
 
 # Install (make sure the virtualenv of the new release is active)
 gitlint # should not work
-pip install -r $GITLINT_DIR/requirements.txt # You can't always install dependencies from testpypi. Just make sure the setup.py file contains the same dependencies as requirements.txt
+push $GITLINT_DIR && pip install -r requirements.txt && popd # You can't always install dependencies from testpypi. Just make sure the setup.py file contains the same dependencies as requirements.txt
 pip install -i https://test.pypi.org/simple/ gitlint
 
 # Do some basic manual testing
@@ -179,7 +178,6 @@ deactivate # deactivate current virtualenv
 
 # Create virtualenv to test the release
 mkdir $GITLINT_TEST_DIR && cd $GITLINT_TEST_DIR
-virtualenv -p /usr/bin/python2.7 .venv27 && source .venv27/bin/activate
 virtualenv -p /usr/bin/python3.8 .venv38 && source .venv38/bin/activate
 
 
