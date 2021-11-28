@@ -6,9 +6,10 @@
 1. Do basic [Manual testing on Windows](https://github.com/jorisroovers/gitlint/wiki/Windows-manual-testing)! 
 2. Check that you've included the latest CLI output in the documentation homepage
 3. Update the CHANGELOG.md
-4. Check if the ```long_description``` in setup.py requires updating
-5. Bump the version number in ```gitlint/__init__.py```, run ```gitlint --version``` and check the version.
-6. Make sure your ```~/.pypirc``` file looks like this:
+4. Check if the `long_description` in setup.py requires updating
+5. Bump the version number in `gitlint-core/gitlint/__init__.py`, run `gitlint --version` and check the version.
+6. Bump the `version` number in `setup.py`
+7. Make sure your `~/.pypirc` file looks like this:
 ```ini
 [distutils]
 index-servers =
@@ -33,7 +34,7 @@ password=xxx
 
 1. On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
    ```
-   deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && python setup.py develop && pip install -r test-requirements.txt && pip install -r doc-requirements.txt
+   deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && pip install -e gitlint-core . && pip install -r test-requirements.txt && pip install -r doc-requirements.txt
    ```
 2. Run tests
 
