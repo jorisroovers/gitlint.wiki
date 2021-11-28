@@ -113,6 +113,7 @@ virtualenv -p /usr/bin/python3.8 .venv38 && source .venv38/bin/activate
 # Install (make sure the virtualenv of the new release is active)
 gitlint # should not work
 pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple gitlint
+pip freeze 
 
 # Do some basic manual testing
 cd $GITLINT_TEST_DIR
