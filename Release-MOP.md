@@ -34,7 +34,7 @@ password=xxx
 
 1. On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
    ```
-   deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && pip install -e gitlint-core . && pip install -r test-requirements.txt && pip install -r doc-requirements.txt
+   deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && pip install -e "gitlint-core[trusted-deps]" . && pip install -r test-requirements.txt && pip install -r doc-requirements.txt
    ```
 2. Run tests
 
