@@ -57,9 +57,10 @@ password=xxx
     ```
 2. Check whether the builds work
     ```bash
+    pushd gitlint-core && python setup.py sdist bdist_wheel && popd
     python setup.py sdist bdist_wheel
     ```
-3. Now extract the source distribution in ```dist/``` and check whether it contains all files
+3. Now extract the source distributions in `dist/` and `gitlint-core/dist/` and check whether they contains all files
 
 # Test upload to test.pypi.org 
 Decent info on how to upload to pypitest https://packaging.python.org/guides/using-testpypi/
@@ -138,7 +139,7 @@ deactivate; cd $GITLINT_DIR && rm -rf $GITLINT_TEST_DIR
 ```bash
 # remove any previous builds
 ./run_tests.sh --clean
-# Do a rebuild
+# Do a rebuild (core)
 python setup.py sdist bdist_wheel
 # Upload to pypitest 
 twine upload dist/*
