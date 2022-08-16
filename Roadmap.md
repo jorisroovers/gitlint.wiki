@@ -13,9 +13,9 @@ NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom
 - [ ] Unit Tests: fix running on Windows (try again :-) )
 
 # 0.15.2 (Next) #
-- [ ] Add `--commit` flag: #141
-- [ ] Merge some open PRs and issues
-- [ ] Upgrade dependencies
+- [x] Add `--commit` flag: #141
+- [x] Merge some open PRs and issues
+- [x] Upgrade dependencies
 
 # 0.15.0 (2020-11-27) #
 This release will not bring new features, just drop support for older python versions
@@ -135,12 +135,10 @@ This release will not bring new features, just drop support for older python ver
 - [ ] Consider using MyPy type checking
 - [ ] Consider converting run_tests.sh to https://github.com/pyinvoke/invoke
 - [ ] Rules for different attributes of the the commit message: date, etc
-- [ ] Consider using https://docusaurus.io/en/
-- [ ] Documentation on how to integrate with Travis
 - [ ] Determine dev versions based on git-sha
 - [ ] Expected files based on yaml (that also check exit_code in test_cli)
-- [ ] Migrate to Azure pipelines?
-- [ ] Log extra output in tests (especially useful to log result.output in test_cli.py)
+
+<!-- continue here to add to Projects -->
 
 - [ ] More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
