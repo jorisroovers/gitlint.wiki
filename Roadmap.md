@@ -1,3 +1,5 @@
+# This page is no longer maintained, but kept here for historic reference. Please refer to our [Kanban Board](https://github.com/users/jorisroovers/projects/1) to get an idea of our roadmap
+
 NOTE: There's a bunch of ideas under the [Future](#Future) section at the bottom of this page. I tend to change my mind on these things on-the-fly as I'm working, so if you have a particular interest in one of these items, it's best to [open an issue](https://github.com/jorisroovers/gitlint/issues).
 
 # 0.16.0 (Future) #
@@ -137,9 +139,6 @@ This release will not bring new features, just drop support for older python ver
 - [ ] Rules for different attributes of the the commit message: date, etc
 - [ ] Determine dev versions based on git-sha
 - [ ] Expected files based on yaml (that also check exit_code in test_cli)
-
-<!-- continue here to add to Projects -->
-
 - [ ] More rules: 
     - Checkbox rules: Developers must add a line to the end of the commit specifying that they've considered
       a number of aspects when committing the code. E.g.: ```gitlint-checks: tests, documentation```.
@@ -157,15 +156,16 @@ This release will not bring new features, just drop support for older python ver
     - body-changed-file-mention: distinction between change file and directory in output
 - [ ] Git hooks:
     - [ ] appending to an existing hook (after user confirmation)
+
+- [ ] Configuration
+   - Support `gitlint-config` in git commit messages to set any config
+   - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
 - [ ] Reporting:
     - [ ] `--summary` option: print out a summary at the end. Contains: number/type or errors
     - [ ] `--count` option: only print out the number of violations
     - [ ] `--report`: html report
     - [ ] INFO report: After linting, gitlint optionally prints some stats (e.g.: This is Joris' 10th commit, totalling 300 lines of change).
      -> this can be implemented using a ```ReportingRule```.
-- [ ] Configuration
-   - Support `gitlint-config` in git commit messages to set any config
-   - Allow additional config to be set by ```GITLINT_CONFIG``` environment variable. This allows config to be set that is system/user specific.
 - [ ] Misc:
     - Extra verbose mode (vvvv): add links to rule violations with more details
     - Improve parsing of messages that are piped into gitlint. Currently we can't extract author name, author email, date, etc from that email
