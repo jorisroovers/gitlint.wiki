@@ -5,12 +5,13 @@ cd <new test repo>
 virtualenv .venv && source .venv/bin/activate
 pip install pre-commit
 echo "\
+repos:
 -   repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v1.2.3
     hooks:
     -   id: trailing-whitespace
 -   repo: https://github.com/jorisroovers/gitlint
-    rev:  main
+    rev:  v0.17.0
     hooks:
     -   id: gitlint
 " > .pre-commit-config.yaml && cat .pre-commit-config.yaml
