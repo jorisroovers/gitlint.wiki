@@ -10,7 +10,7 @@ echo "\
     hooks:
     -   id: trailing-whitespace
 -   repo: https://github.com/jorisroovers/gitlint
-    rev:  master
+    rev:  main
     hooks:
     -   id: gitlint
 " > .pre-commit-config.yaml && cat .pre-commit-config.yaml
