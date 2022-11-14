@@ -1,9 +1,14 @@
 # Machine prep
 If you're on a cloud instance, make sure you have the latest code and are on the `main` branch.
 ```sh
-git pull
-git checkout main
+# Remove any previous installations
+rd /s /q gitlint
+git clone https://github.com/jorisroovers/gitlint.git
+cd gitlint-core
+python setup.py develop
+cd .. # main gitlint dir
 pip install -r requirements.txt
+# Optional
 pip install -r test-requirements.txt
 ```
 
