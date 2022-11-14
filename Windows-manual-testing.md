@@ -28,7 +28,8 @@ echo WIP: test | gitlint --contrib CC1 --debug
 echo WIP: tëst | gitlint
 
 # Seems to work
-gitlint --debug --commits "3ee281^..3ee281"
+gitlint --debug --commit 3ee281
+
 
 # Env variables (works)
 Set GITLINT_DEBUG=True
