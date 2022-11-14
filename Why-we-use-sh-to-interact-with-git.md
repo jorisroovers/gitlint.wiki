@@ -1,3 +1,5 @@
+**gitlint no longer uses `sh` by default , this page is kept here for reference only**
+
 This page documents why we are using [sh](https://github.com/amoffat/sh) over a proper git library implementation.
 
 [Sh](https://github.com/amoffat/sh):
