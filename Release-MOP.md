@@ -32,7 +32,7 @@ password=xxx
 # Final round of pre-release testing
 ## Code Tests
 
-1. On your host machine (not in Vagrant), make sure to reinstall your virtualenv and install gitlint in develop mode:
+1. On your host machine, make sure to reinstall your virtualenv and install gitlint in develop mode:
    ```sh
    deactivate && rm -rf .venv && virtualenv .venv && source .venv/bin/activate && pip install -e "gitlint-core[trusted-deps]" . && pip install -r test-requirements.txt && pip install -r doc-requirements.txt
    ```
@@ -40,8 +40,6 @@ password=xxx
 
     ```sh 
     ./run_tests.sh -a
-     # in vagrant
-    ./run_tests.sh -a --all-env
     ```
 ## Doc tests
 1. Check if docs build  
@@ -97,8 +95,6 @@ Check if package is properly uploaded and documentation looks good at:
 
 ## Test installation of test package
 ```sh
-# SSH into Vagrant VM
-vagrant up && vagrant ssh
 
 # Set release variable for the next steps
 export RELEASE_VERSION=`python -c "import gitlint; print(gitlint.__version__)"`; export GITLINT_DIR=`pwd`; export GITLINT_TEST_DIR="/tmp/release-test-$RELEASE_VERSION"
@@ -185,9 +181,6 @@ Check packages at:
 
 ## Test installation of released package
 ```sh
-# SSH into Vagrant VM
-vagrant up && vagrant ssh
-
 # Set release variable for the next steps
 export RELEASE_VERSION=`python -c "import gitlint; print(gitlint.__version__)"`; export GITLINT_DIR=`pwd`; export GITLINT_TEST_DIR="/tmp/release-$RELEASE_VERSION"
 echo -e "RELEASE_VERSION: $RELEASE_VERSION\nGITLINT_DIR: $GITLINT_DIR\nGITLINT_TEST_DIR: $GITLINT_TEST_DIR"
