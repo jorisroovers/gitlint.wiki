@@ -1,12 +1,30 @@
+# Pre-release checks
+**IMPORTANT**: Ensure the versions in `gitlint-core/gitlint/__init__.py` and the dependency specified in the top-level gitlint `pyproject.toml` dependency match!
+```ini
+dependencies = [
+    "gitlint-core[trusted-deps]==0.19.0dev2",
+]
+```
+
+
+# Release
 ```sh
 export HATCH_INDEX_USER=<username>
 export HATCH_INDEX_AUTH=<password>
+```
+```sh
 cd gitlint-core
+hatch clean
+hatch build
+hatch publish -r test
+
+cd .. # gitlint
 hatch clean
 hatch build
 hatch publish -r test
 ```
 
+Published at: https://test.pypi.org/project/gitlint/#history
 Published at: https://test.pypi.org/project/gitlint-core/#history
 
 # Post-release Testing
