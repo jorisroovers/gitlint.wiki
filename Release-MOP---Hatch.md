@@ -43,3 +43,10 @@ hatch run qa:integration-tests # This must fail since no gitlint installed
 hatch run qa:pip install --no-cache -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple gitlint==$GITLINT_RELEASE_VERSION
 hatch run qa:integration-tests
 ```
+
+# Post Release Actions
+## Version bump
+```sh
+hatch version minor,dev
+```
+
