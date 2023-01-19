@@ -25,7 +25,12 @@ hatch publish -r test
 ```
 
 Published at: https://test.pypi.org/project/gitlint/#history
+
 Published at: https://test.pypi.org/project/gitlint-core/#history
+
+# TODO
+- [ ] Docker
+- [ ] Checkout existing MOP, not fully reviewed
 
 # Post-release Testing
 Trying it out:
