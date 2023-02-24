@@ -32,6 +32,38 @@ git push --tags
 ## Create a new release on github
 Go to the [releases page](https://github.com/jorisroovers/gitlint/releases) and create a new release. Copy in changes from the [raw CHANGELOG.md](https://raw.githubusercontent.com/jorisroovers/gitlint/main/CHANGELOG.md)
 
+# Manual sanity checks
+
+## PyPI
+
+```sh
+GITLINT_VERSION="$(hatch version)"
+```
+
+```sh
+virtualenv "/tmp/gitlint-release-$GITLINT_VERSION" &&  source "/tmp/gitlint-release-$GITLINT_VERSION/bin/activate"
+pip install gitlint
+gitlint --version
+gitlint --debug
+```
+
+## Docker
+```sh
+# Remove local copies
+docker image rm -f jorisroovers/gitlint:$GITLINT_VERSION
+docker image rm -f jorisroovers/gitlint:latest
+docker image rm -f jorisroovers/gitlint
+
+
+# Pull image from dockerhub and test again
+docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --version
+docker run -v $(pwd):/repo jorisroovers/gitlint:$GITLINT_VERSION --debug
+docker run -v $(pwd):/repo jorisroovers/gitlint:latest --version
+docker run -v $(pwd):/repo jorisroovers/gitlint:latest --debug
+docker run -v $(pwd):/repo jorisroovers/gitlint --version
+docker run -v $(pwd):/repo jorisroovers/gitlint --debug
+```
+
 # Post Release Steps
 ## Bump version to dev
 
