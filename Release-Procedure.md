@@ -52,3 +52,5 @@ git push
 ## Ask harens in associated Release Plan issue to push builds for homebrew and macports
 
 ## Create Release Plan issue and milestone for next release on github
+
+## Announce new release
