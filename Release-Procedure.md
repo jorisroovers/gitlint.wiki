@@ -36,6 +36,8 @@ Go to the [releases page](https://github.com/jorisroovers/gitlint/releases) and 
 Publishing a github release will automatically trigger the gitlint release automation:
 https://github.com/jorisroovers/gitlint/actions/workflows/github-release.yml
 
+Note that making an edit to a published release will NOT retrigger the release automation (so it's safe to edit typos the release notes).
+
 **WAIT FOR THE RELEASE AUTOMATION TO FINISH**
 
 ## Push new docs
