@@ -23,8 +23,7 @@ Full Release details in CHANGELOG.md.
 
 ## Tag git commit
 ```bash
-export GITLINT_VERSION_TAG=v$(hatch version); echo $GITLINT_VERSION_TAG
-git tag $GITLINT_VERSION_TAG
+git tag v0.19.0rc1
 git tag --list
 git push --tags
 ```
