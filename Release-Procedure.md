@@ -8,7 +8,7 @@
 
 Set env var, used below
 ```sh
-GITLINT_VERSION="v0.19.0rc1"
+export GITLINT_VERSION="v0.19.0rc1"
 ```
 
 ## Commit and push release commit to github
