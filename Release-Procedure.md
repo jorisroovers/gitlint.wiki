@@ -74,7 +74,7 @@ docker run -v $(pwd):/repo jorisroovers/gitlint --debug
 ```
 
 # Post Release Steps
-## Bump version to dev
+## 1. Bump version to dev
 
 Bump the version number in `gitlint/__init__.py`
 ```sh
@@ -92,6 +92,8 @@ git push
 
 ## Ask harens in associated Release Plan issue to push builds for homebrew and macports
 
+## Close the release github milestone and Release Plan issue
+
 ## Create Release Plan issue and milestone for next release on github
 
-## Announce new release
+## Announce new release (social media, etc)
