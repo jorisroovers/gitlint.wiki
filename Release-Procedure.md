@@ -31,6 +31,11 @@ git push --tags
 ## Create a new release on github
 Go to the [releases page](https://github.com/jorisroovers/gitlint/releases) and create a new release. Copy in changes from the [raw CHANGELOG.md](https://raw.githubusercontent.com/jorisroovers/gitlint/main/CHANGELOG.md)
 
+Publishing a github release will automatically trigger the gitlint release automation:
+https://github.com/jorisroovers/gitlint/actions/workflows/github-release.yml
+
+**WAIT FOR THE RELEASE AUTOMATION TO FINISH **
+
 # Manual sanity checks
 
 ## PyPI
