@@ -6,11 +6,6 @@
 
 # Release
 
-## Push new docs
-```
-mkdocs gh-deploy
-```
-
 ## Commit and push release commit to github
 Template commit message:
 ```
@@ -37,6 +32,11 @@ Publishing a github release will automatically trigger the gitlint release autom
 https://github.com/jorisroovers/gitlint/actions/workflows/github-release.yml
 
 **WAIT FOR THE RELEASE AUTOMATION TO FINISH **
+
+## Push new docs
+```
+hatch run docs:mkdocs gh-deploy
+```
 
 # Manual sanity checks
 
