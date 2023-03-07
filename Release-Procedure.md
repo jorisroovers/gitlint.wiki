@@ -25,7 +25,7 @@ Full Release details in CHANGELOG.md.
 
 ## Tag git commit
 ```bash
-git tag v0.19.0rc1
+git tag $GITLINT_VERSION
 git tag --list
 git push --tags
 ```
