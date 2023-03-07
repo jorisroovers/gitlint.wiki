@@ -6,6 +6,11 @@
 
 # Release
 
+Set env var, used below
+```sh
+GITLINT_VERSION="v0.19.0rc1"
+```
+
 ## Commit and push release commit to github
 Template commit message:
 ```
@@ -31,7 +36,7 @@ Go to the [releases page](https://github.com/jorisroovers/gitlint/releases) and 
 Publishing a github release will automatically trigger the gitlint release automation:
 https://github.com/jorisroovers/gitlint/actions/workflows/github-release.yml
 
-**WAIT FOR THE RELEASE AUTOMATION TO FINISH **
+**WAIT FOR THE RELEASE AUTOMATION TO FINISH**
 
 ## Push new docs
 ```
@@ -41,10 +46,6 @@ hatch run docs:mkdocs gh-deploy
 # Manual sanity checks
 
 ## PyPI
-
-```sh
-GITLINT_VERSION="$(hatch version)"
-```
 
 ```sh
 virtualenv "/tmp/gitlint-release-$GITLINT_VERSION" &&  source "/tmp/gitlint-release-$GITLINT_VERSION/bin/activate"
