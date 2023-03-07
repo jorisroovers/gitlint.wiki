@@ -57,7 +57,7 @@ gitlint --debug
 ```
 
 ## Docker
-Note: for 0.19.0, the docker images were only automatically pushed to `latest_dev`, had to rerun the docker build for `latest` and `0.19.0`
+Note: for 0.19.0, the docker images were only automatically pushed to `latest_dev`, had to manually run the docker publish workflow for `latest` and `0.19.0`
 
 ```sh
 # Remove local copies
