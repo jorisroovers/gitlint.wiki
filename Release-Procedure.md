@@ -1,6 +1,8 @@
 # Pre-release work
 - Check that you've included the latest CLI output in the documentation homepage
 - Update the CHANGELOG.md
+- Consider releasing a release candidate first (e.g. `0.19.0.rc1`)
+
 
 # Release
 
