@@ -76,11 +76,12 @@ docker run -v $(pwd):/repo jorisroovers/gitlint --debug
 ```
 
 # Post Release Steps
-## 1. Bump version to dev
+## Bump version to dev
 
-Bump the version number in `gitlint/__init__.py`
 ```sh
-# From host system
+# Update CHANGELOG.md to include new version number
+
+# The commit the changelog and tag the commit
 export NEW_VERSION="0.9.0dev"
 echo -e "Version bump to $NEW_VERSION\n\nBumped version to $NEW_VERSION." > /tmp/gitlint-$NEW_VERSION-version-bump-commitmsg
 git commit -F /tmp/gitlint-$NEW_VERSION-version-bump-commitmsg
