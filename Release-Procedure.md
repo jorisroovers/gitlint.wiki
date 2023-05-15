@@ -42,7 +42,7 @@ Note that making an edit to a published release will NOT retrigger the release a
 
 ## Push new docs
 ```sh
-hatch run docs:mike deploy --push $GITLINT_VERSION latest
+hatch run docs:mike deploy --push --update-aliases $GITLINT_VERSION latest
 
 # In case of issues, remember that `mike deploy` only creates new commits on `gh-pages` branch. 
 # You can always manually switch to the `gh-pages` branch and manually push and or/fix.
